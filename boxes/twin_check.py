@@ -9,7 +9,7 @@ Run it with:  python -m boxes.twin_check
 """
 import pandas as pd
 
-from boxes.preprocessing import DATA_DIR, SPLITS_DIR, split_twins
+from boxes.preprocessing import RAW_DIR, SPLITS_DIR, split_twins
 from boxes.Product_description import load_alerts
 
 # Numbers from the first check (product + description only, on the OLD files).
@@ -43,8 +43,8 @@ def run(title: str, library_path, other_paths: dict, expected: dict | None) -> N
 
 if __name__ == "__main__":
     run("OLD files",
-        DATA_DIR / "knowledge.jsonl",
-        {"dev": DATA_DIR / "dev.jsonl", "test": DATA_DIR / "test.jsonl"},
+        RAW_DIR / "knowledge.jsonl",
+        {"dev": RAW_DIR / "dev.jsonl", "test": RAW_DIR / "test.jsonl"},
         OLD_CHECK)
     run("NEW splits",
         SPLITS_DIR / "library.jsonl",

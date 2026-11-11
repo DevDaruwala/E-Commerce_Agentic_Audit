@@ -1,8 +1,9 @@
 import json
 from pathlib import Path
 
-# data/knowledge.jsonl, found relative to this file (boxes/ -> project root -> data/).
-KNOWLEDGE_PATH = Path(__file__).resolve().parent.parent / "data" / "knowledge.jsonl"
+# data/splits/library.jsonl (the cleaned library), found relative to this file
+# (boxes/ -> project root -> data/).
+KNOWLEDGE_PATH = Path(__file__).resolve().parent.parent / "data" / "splits" / "library.jsonl"
 
 
 def load_alerts(path: Path) -> list[dict]:

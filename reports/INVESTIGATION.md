@@ -28,13 +28,13 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
 | I-12 | D14 says near-copies "often" share no danger, but it is 6% | Low | open |
 | I-13 | Headline "1 to 616 near-copies" mixes collections | Low | open |
 | I-14 | E18 says the score changes, then says time effects are hard to see | Low | open |
-| I-15 | 79 library alerts are dated after dev starts | Low | explained (likely) |
-| I-16 | Old split files in `data/` don't match `data/splits/` | Medium | open |
+| I-15 | 79 library alerts are dated after dev starts; the 4 dev alerts from 2026 are twins of older dev alerts, on purpose | Low | explained |
+| I-16 | Raw files and cleaned files shared the names `dev.jsonl` and `test.jsonl`, so they were easy to mix up (not old leftovers) | Medium | fixed |
 | I-17 | B9 (chemical names) has not run | Low | open |
 | I-18 | Nobody has read the 20 hand-review examples yet | Medium | open |
 | I-19 | Closer neighbours share law and danger more often, but exact copies lose on danger | High | explained (likely) |
 | I-20 | Before the classifier: clean old split files and build one honest scorecard; the rest can wait (who does what, session plan and gates inside) | High | open |
-| I-21 | The general safety law has two names (old Directive, new Regulation), so right answers get marked wrong | High | open |
+| I-21 | The general safety law has two names (old Directive, new Regulation), so right answers get marked wrong | High | fixed |
 | I-22 | Thin descriptions (text that only repeats the product name) score lower | Medium | open |
 
 ---
@@ -254,7 +254,7 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
 - **Next check:** fix together with I-06 and I-11.
 
 ## I-15 79 library alerts are dated after dev starts
-- **Status:** explained (likely) · **Severity:** Low
+- **Status:** explained (the 4 dev alerts checked 2026-11-11) · **Severity:** Low
 - **Where we found it:** `data/splits/library.jsonl`, `data/splits/dev.jsonl` (field `report_date`)
 - **What we found:** 79 library alerts are dated on or after 2025-07-04 (dev's first
   date), up to 2026-10-23. 4 dev alerts are dated 2026 (test period).
@@ -264,10 +264,25 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
 - **Why it might be:** the pipeline keeps twins (the same product reported again)
   together in the part where the first one landed, so no product sits in both
   library and test. That is on purpose.
-- **Next check:** confirm the 4 dev alerts from 2026 are twins of dev alerts in the same way.
+- **Checked on 2026-11-11 (the 4 dev alerts):** all 4 dev alerts dated 2026 are twins
+  of older dev alerts. Each twin group sits entirely in dev, so nothing is split across
+  parts. That is the rule working as planned, not a mistake.
 
-## I-16 Old split files in `data/` don't match `data/splits/`
-- **Status:** open · **Severity:** Medium
+  | Dev alert (2026) | Older twin, also in dev | Twin group |
+  |---|---|---|
+  | SR/01311/26 (2026-05-01) | SR/02671/25 (2025-07-25) | 12100 |
+  | SR/01448/26 (2026-05-22) | SR/03987/25 (2025-11-14) | 13388 |
+  | SR/01571/26 (2026-06-05) | SR/02929/25 (2025-08-15) | 12323 |
+  | OR/00115/26 (2026-10-23) | SR/03373/25 (2025-09-26) | 12763 |
+
+  All 4 are "Passenger car" alerts. The 79 library alerts were counted again on
+  2026-11-11 and the number still holds (79 on or after 2025-07-04). Only library
+  alert 17228 was checked one by one; the other 78: not checked yet.
+- **Next check:** none needed for the 4 dev alerts. Optional: check that the other 78
+  library alerts also have an older twin in the library.
+
+## I-16 Raw files and cleaned files shared the names `dev.jsonl` and `test.jsonl` (not old leftovers)
+- **Status:** fixed (2026-11-11) · **Severity:** Medium
 - **Where we found it:** `data/dev.jsonl`, `data/knowledge.jsonl`, `data/test.jsonl`
   against `data/splits/`
 - **What we found:** `data/dev.jsonl` has 1,609 rows (dates 2022-01-07 to 2025-11-28);
@@ -276,9 +291,27 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
   (`boxes/probes.py`, `_read_split`).
 - **The metric in plain words:** none; this is housekeeping.
 - **Real example:** the row counts above.
-- **Why it might be:** files left over from an older pipeline run.
-- **Next check:** search the code for anything still reading the old files, then move
-  them to an `old/` folder or delete them.
+- **Why it happened (checked 2026-11-11):** our first guess, "files left over from an
+  older run", was wrong. The three top-level files are the **raw pool**: the original
+  download of 17,275 alerts. `run_pipeline` reads them every time it builds the splits
+  (`POOL_FILES` in `boxes/preprocessing.py`). Their own split is not by date, so the
+  pipeline pools them and splits again. After removing 334 duplicates that gives
+  16,941 rows (11,913 + 1,658 + 3,370). So the earlier advice "move or delete the old
+  files" was wrong: deleting them would have broken the pipeline.
+- **The real risk:** two files called `dev.jsonl` and two called `test.jsonl`, with
+  different rows, one folder apart. Loading the wrong one scores the wrong rows.
+- **What we did (fixed):**
+  - Moved the 3 raw files to `data/raw/`. No two files share a name now.
+  - Added `RAW_DIR` in `boxes/preprocessing.py`; `load_pool` and `run_pipeline` read from it.
+  - Updated `boxes/twin_check.py`, `data/README.md` and `.gitignore` (now `data/raw/`).
+  - Fixed the comment on `KNOWLEDGE_PATH` in `boxes/Product_description.py`; it points
+    at `data/splits/library.jsonl`.
+  - Checked: 120 tests passed, and `twin_check` on the raw files still gives
+    390 (dev) and 535 (test). The splits were not rebuilt for this fix.
+- **Still open:** the subtitle of `data_report.qmd` still says `data/knowledge.jsonl`
+  (report wording work). The I-20 table row for I-16 still says "move or delete"; it is
+  out of date.
+- **Next check:** none.
 
 ## I-17 B9 (chemical names) has not run
 - **Status:** open · **Severity:** Low
@@ -378,7 +411,7 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
   | Session | Build | Solves | Who | Ends with (commit) |
   |---|---|---|---|---|
   | Today | Save all probe work in git (code, tests, reports, this log, `/addinvest`) | Nothing gets lost | Dev types, Claude explains | "Add probe report, investigation log, /addinvest" |
-  | S1 | Move old split files; merge GPSD/GPSR into one label; check the 4 dev alerts from 2026 | I-16, I-21, I-15 | Claude, Dev watches and types git | Clean data, the same everywhere |
+  | S1 (work done 2026-11-11; commit pending) | Move old split files; merge GPSD/GPSR into one label; check the 4 dev alerts from 2026 | I-16, I-21, I-15 | Claude, Dev watches and types git | Clean data, the same everywhere |
   | S2 | Scorecard function: score with/without copies, without Chemical, macro-F1, for risk and law | I-01, I-02, I-03, I-04 | Dev with `/box` | Scorecard + tests on a 3-row table |
   | S3 | Luck, category rule and vote through the scorecard → honest baseline table | Round 1 of the plan done | Dev | Baseline table saved |
   | Homework | Read the 20 hand-review examples | I-18 | Dev alone | One line per alert |
@@ -431,7 +464,7 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
   and vote through it (honest baseline table), then add the classifier as one more row.
 
 ## I-21 The general safety law has two names (old Directive, new Regulation), so right answers get marked wrong
-- **Status:** open · **Severity:** High
+- **Status:** fixed (2026-11-11; scores not re-run yet) · **Severity:** High
 - **Where we found it:** our label check on 2026-11-11 while planning the law
   classifier; `data/splits/library.jsonl` and `data/splits/dev.jsonl` (field
   `law_names`). The plan already warns about it: `project_plan.md` line 157 ("Treat
@@ -461,9 +494,28 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
   (in force from 13 December 2024; date from EU law, not checked in our repo), so
   newer alerts use the new name. Guess: some alerts from 2023 and 2025 were labelled
   differently by individual countries, which is why the change is not a clean cut.
-- **Next check:** merge both names into one label, "General Product Safety
-  (GPSD/GPSR)", before training. Then re-score the law vote and category rule to see
-  how much they go up.
+- **What we did (fixed, 2026-11-11):** both names now get one label, "General Product
+  Safety (GPSD/GPSR)".
+  - New function `merge_law_names` in `boxes/preprocessing.py`. `run_pipeline` calls it
+    right after `load_pool`, before duplicates are compared (duplicates are found
+    partly by the law names, so the merge has to come first). It works on a copy; the
+    raw files are not changed.
+  - Rebuilt `data/splits/` and all 4 ChromaDB collections (ChromaDB keeps the law
+    names as labels, so it held the old two names). The embedding numbers did not need
+    a rebuild, because the law is not part of the embedded text.
+
+  | Part | Before | After (merged label) |
+  |---|---|---|
+  | Library | Directive 1,043 + Regulation 145 | 1,188 |
+  | Dev | Regulation 120 + Directive 5 | 125 |
+  | Test | Regulation 342 + Directive 2 | 344 |
+  | Rows (library / dev / test) | 11,913 / 1,658 / 3,370 | unchanged |
+
+  Tests: 122 passed (2 new ones for the merge in `tests/test_pipeline.py`).
+- **Still open:** the law vote (0.86) and category rule (0.80) quoted above were NOT
+  re-scored after the merge. How much they rise: not checked yet. That happens with the
+  S2 scorecard.
+- **Next check:** re-score the law vote and category rule through the S2 scorecard.
 
 ## I-22 Thin descriptions (text that only repeats the product name) score lower
 - **Status:** open · **Severity:** Medium

@@ -3,7 +3,7 @@ import json
 
 import pytest
 
-from boxes.preprocessing import run_pipeline
+from boxes.preprocessing import GPS_LAW, merge_law_names, run_pipeline
 
 
 def alert(case, date, product, name="N", brand="B", description=None, risk=("Injuries",)):
@@ -91,3 +91,22 @@ def test_save_false_writes_nothing(folders):
     data, out = folders
     run_pipeline(data, out, save=False)
     assert not out.exists()
+
+
+def test_merge_law_names_gives_one_label():
+    """Directive, Regulation and both-in-one-alert all end as the same single label."""
+    rows = [
+        {"case_number": "A", "law_names": ["General Product Safety Directive"]},
+        {"case_number": "B", "law_names": ["General Product Safety Regulation", "Toy Safety Directive"]},
+        {"case_number": "C", "law_names": ["General Product Safety Directive", "General Product Safety Regulation"]},
+    ]
+    merged = merge_law_names(rows)
+    assert merged[0]["law_names"] == [GPS_LAW]
+    assert merged[1]["law_names"] == [GPS_LAW, "Toy Safety Directive"]  # other laws untouched
+    assert merged[2]["law_names"] == [GPS_LAW]                          # no repeated label
+    assert rows[0]["law_names"] == ["General Product Safety Directive"]  # input not changed
+
+
+def test_merge_law_names_handles_missing_laws():
+    merged = merge_law_names([{"case_number": "D", "law_names": None}, {"case_number": "E"}])
+    assert [m["law_names"] for m in merged] == [[], []]

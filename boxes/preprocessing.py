@@ -34,7 +34,8 @@ import numpy as np
 import pandas as pd
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
-# The three old files together hold every alert. Their own split is not by date,
+RAW_DIR = DATA_DIR / "raw"  # the original download, never changed
+# The three raw files together hold every alert. Their own split is not by date,
 # so we pool them and split again.
 POOL_FILES = ["knowledge.jsonl", "dev.jsonl", "test.jsonl"]
 SPLITS_DIR = DATA_DIR / "splits"
@@ -43,8 +44,8 @@ LIBRARY_SHARE = 0.70  # oldest 70% of the alerts
 DEV_SHARE = 0.10      # the next 10%; the newest 20% is the test set
 
 
-def load_pool(data_dir: Path = DATA_DIR, files: list[str] = POOL_FILES) -> list[dict]:
-    """Read the old files, join them, and check that no case number appears twice."""
+def load_pool(data_dir: Path = RAW_DIR, files: list[str] = POOL_FILES) -> list[dict]:
+    """Read the raw files, join them, and check that no case number appears twice."""
     alerts = []
     for name in files:
         with open(data_dir / name, encoding="utf-8") as f:
@@ -53,6 +54,29 @@ def load_pool(data_dir: Path = DATA_DIR, files: list[str] = POOL_FILES) -> list[
     if len(set(case_numbers)) != len(case_numbers):
         raise ValueError("the same case number appears in more than one file")
     return alerts
+
+
+# The same law under two names: the old Directive and the new Regulation (I-21).
+# A computer counts two names as two answers, so we give them one label.
+GPS_LAW = "General Product Safety (GPSD/GPSR)"
+GPS_OLD_NAMES = {"General Product Safety Directive", "General Product Safety Regulation"}
+
+
+def merge_law_names(alerts: list[dict]) -> list[dict]:
+    """Return a copy of the alerts where both General Product Safety names are one label.
+
+    Other law names stay as they are. If an alert lists both names, the label
+    appears once. The input list and the raw files are never changed.
+    """
+    merged = []
+    for alert in alerts:
+        laws = []
+        for law in alert.get("law_names") or []:
+            law = GPS_LAW if law in GPS_OLD_NAMES else law
+            if law not in laws:
+                laws.append(law)
+        merged.append({**alert, "law_names": laws})
+    return merged
 
 
 def twin_key(alert: dict) -> tuple:
@@ -372,11 +396,12 @@ def _write_jsonl(df: pd.DataFrame, path: Path) -> None:
             f.write(json.dumps(record, ensure_ascii=False, default=_json_default) + "\n")
 
 
-def run_pipeline(data_dir: Path = DATA_DIR, out_dir: Path = SPLITS_DIR, save: bool = True):
+def run_pipeline(data_dir: Path = RAW_DIR, out_dir: Path = SPLITS_DIR, save: bool = True):
     """Run every preprocessing step in order and (optionally) save the result.
 
     Steps:
-      1. Pool: read the old files into one list of alerts.
+      1. Pool: read the raw files (data/raw/) into one list of alerts, and give the
+         two General Product Safety names one label (before duplicates are compared).
       2. Split by date into library / dev / test (twin groups kept whole).
       3. Remove duplicates inside each part (same product + same answer, oldest kept).
       4. Remove Group 1 twins from dev and test, and mark Group 2 ("same_words_in_library").
@@ -387,7 +412,7 @@ def run_pipeline(data_dir: Path = DATA_DIR, out_dir: Path = SPLITS_DIR, save: bo
     summary = the number of rows after every step.
     """
     # Steps 1 and 2: pool and split. check_split prints a table and stops on a problem.
-    pool = load_pool(data_dir)
+    pool = merge_law_names(load_pool(data_dir))
     print(f"{len(pool)} alerts in the pool\n\nAfter the split by date:")
     raw_parts = split_by_date(pool)
     check_split(raw_parts)

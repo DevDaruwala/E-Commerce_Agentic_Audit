@@ -1,7 +1,7 @@
 # data/ — what is what
 
 ## Raw data (never change these)
-`knowledge.jsonl`, `dev.jsonl`, `test.jsonl`
+`raw/knowledge.jsonl`, `raw/dev.jsonl`, `raw/test.jsonl`
 
 The alerts as downloaded. Together they hold all 17,275 alerts (every case number
 once). Their own split is NOT by date, so do not use them as library / dev / test.
