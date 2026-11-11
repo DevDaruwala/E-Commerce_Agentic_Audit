@@ -1,0 +1,13 @@
+method,view,rows,danger_hit_rate,danger_macro_f1,law_hit_rate,law_macro_f1
+luck,All,1658,0.4789,0.0381,0.2986,0.0192
+luck,Without copies,1251,0.4109,0.0343,0.1847,0.013
+luck,Without Chemical,864,0.0,0.0,0.0162,0.0014
+luck,Without both,737,0.0,0.0,0.019,0.0016
+category rule,All,1658,0.6972,0.2369,0.8311,0.4271
+category rule,Without copies,1251,0.6355,0.2255,0.7914,0.417
+category rule,Without Chemical,864,0.5903,0.2146,0.8241,0.41
+category rule,Without both,737,0.5794,0.2092,0.8182,0.406
+vote (5 neighbours),All,1658,0.813,0.4283,0.8987,0.6451
+vote (5 neighbours),Without copies,1251,0.789,0.4297,0.8705,0.6352
+vote (5 neighbours),Without Chemical,864,0.6852,0.413,0.8646,0.5615
+vote (5 neighbours),Without both,737,0.6934,0.4186,0.8494,0.5583
