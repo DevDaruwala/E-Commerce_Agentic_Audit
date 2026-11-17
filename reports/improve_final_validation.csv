@@ -1,0 +1,5 @@
+candidate,idea,both_f1,spread,danger_f1,law_f1,danger_hit,law_hit
+baseline,baseline,0.5933,0.007,0.5453,0.6414,0.885,0.935
+oversampling alone,oversample rare 0.5,0.6984,0.0041,0.6201,0.7767,0.8796,0.9362
+best single,oversample 0.5 + category one-hot,0.7079,0.0083,0.6294,0.7864,0.8835,0.938
+combined,combined,0.7113,0.0106,0.6243,0.7983,0.8823,0.9426

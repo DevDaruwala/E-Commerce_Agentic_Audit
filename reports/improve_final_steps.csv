@@ -1,0 +1,7 @@
+head,step,tau,alpha,hit_rate,macro_f1
+danger,ensemble only,0.0,0.0,0.8863,0.6298
+danger,ensemble + tau,0.0,0.0,0.8863,0.6298
+danger,ensemble + tau + vote blend,0.5,0.25,0.885,0.635
+law,ensemble only,0.0,0.0,0.9373,0.7831
+law,ensemble + tau,0.25,0.0,0.9373,0.7892
+law,ensemble + tau + vote blend,0.0,0.25,0.9448,0.809

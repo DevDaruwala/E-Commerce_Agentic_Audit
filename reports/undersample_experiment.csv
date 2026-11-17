@@ -1,0 +1,17 @@
+method,view,rows,danger_hit_rate,danger_macro_f1,law_hit_rate,law_macro_f1
+vote (5 neighbours),All,1658,0.813,0.4283,0.8987,0.6451
+vote (5 neighbours),Without copies,1251,0.789,0.4297,0.8705,0.6352
+vote (5 neighbours),Without Chemical,864,0.6852,0.413,0.8646,0.5615
+vote (5 neighbours),Without both,737,0.6934,0.4186,0.8494,0.5583
+classifier plain,All,1658,0.8076,0.39,0.9011,0.4598
+classifier plain,Without copies,1251,0.7794,0.3873,0.8769,0.4456
+classifier plain,Without Chemical,864,0.6736,0.3689,0.8773,0.391
+classifier plain,Without both,737,0.6757,0.3705,0.8697,0.3821
+classifier balanced,All,1658,0.7823,0.4643,0.9041,0.6217
+classifier balanced,Without copies,1251,0.7458,0.4616,0.8769,0.6129
+classifier balanced,Without Chemical,864,0.6898,0.4756,0.8912,0.566
+classifier balanced,Without both,737,0.6947,0.4782,0.8792,0.5642
+"classifier plain, Chemical undersampled",All,1658,0.7973,0.3874,0.892,0.4457
+"classifier plain, Chemical undersampled",Without copies,1251,0.7658,0.3845,0.8649,0.4335
+"classifier plain, Chemical undersampled",Without Chemical,864,0.7002,0.3715,0.8877,0.4054
+"classifier plain, Chemical undersampled",Without both,737,0.7069,0.3739,0.882,0.4004
