@@ -15,6 +15,7 @@ notes/raw/
 data/alerts.jsonl
 data/alerts_grouped.jsonl
 data/raw/
+data/experiments/
 data/test_near_twins.txt
 
 # Trained models (these are generated, not source code)

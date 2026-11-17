@@ -11,3 +11,19 @@ vote (5 neighbours),All,1658,0.813,0.4283,0.8987,0.6451
 vote (5 neighbours),Without copies,1251,0.789,0.4297,0.8705,0.6352
 vote (5 neighbours),Without Chemical,864,0.6852,0.413,0.8646,0.5615
 vote (5 neighbours),Without both,737,0.6934,0.4186,0.8494,0.5583
+classifier plain,All,1658,0.8076,0.39,0.9011,0.4598
+classifier plain,Without copies,1251,0.7794,0.3873,0.8769,0.4456
+classifier plain,Without Chemical,864,0.6736,0.3689,0.8773,0.391
+classifier plain,Without both,737,0.6757,0.3705,0.8697,0.3821
+classifier balanced,All,1658,0.7823,0.4643,0.9041,0.6217
+classifier balanced,Without copies,1251,0.7458,0.4616,0.8769,0.6129
+classifier balanced,Without Chemical,864,0.6898,0.4756,0.8912,0.566
+classifier balanced,Without both,737,0.6947,0.4782,0.8792,0.5642
+network plain,All,1658,0.8088,0.4278,0.9107,0.4972
+network plain,Without copies,1251,0.7818,0.4266,0.8905,0.4896
+network plain,Without Chemical,864,0.6887,0.4136,0.875,0.4251
+network plain,Without both,737,0.6947,0.417,0.8684,0.4224
+network balanced,All,1658,0.7455,0.4236,0.8818,0.5752
+network balanced,Without copies,1251,0.6978,0.4177,0.8497,0.5761
+network balanced,Without Chemical,864,0.6458,0.4388,0.8565,0.526
+network balanced,Without both,737,0.6445,0.4381,0.8426,0.529

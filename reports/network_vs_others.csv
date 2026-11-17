@@ -1,0 +1,65 @@
+challenger,against,label,view,measure,rows,other,network,difference,low,high,verdict
+network plain,vote (5 neighbours),danger,All,hit rate,1658,0.813,0.8088,-0.0042,-0.0193,0.0103,tie
+network plain,vote (5 neighbours),danger,All,macro-F1,1658,0.4283,0.4278,-0.0005,-0.0291,0.0246,tie
+network plain,vote (5 neighbours),danger,Without copies,hit rate,1251,0.789,0.7818,-0.0072,-0.0256,0.012,tie
+network plain,vote (5 neighbours),danger,Without copies,macro-F1,1251,0.4297,0.4266,-0.0031,-0.0306,0.0227,tie
+network plain,vote (5 neighbours),danger,Without Chemical,hit rate,864,0.6852,0.6887,0.0035,-0.0208,0.0289,tie
+network plain,vote (5 neighbours),danger,Without Chemical,macro-F1,864,0.413,0.4136,0.0006,-0.0292,0.0276,tie
+network plain,vote (5 neighbours),danger,Without both,hit rate,737,0.6934,0.6947,0.0014,-0.0271,0.0299,tie
+network plain,vote (5 neighbours),danger,Without both,macro-F1,737,0.4186,0.417,-0.0016,-0.0288,0.0288,tie
+network plain,vote (5 neighbours),law,All,hit rate,1658,0.8987,0.9107,0.0121,-0.0018,0.0253,tie
+network plain,vote (5 neighbours),law,All,macro-F1,1658,0.6451,0.4972,-0.1479,-0.1896,-0.0817,worse
+network plain,vote (5 neighbours),law,Without copies,hit rate,1251,0.8705,0.8905,0.02,0.0032,0.0384,better
+network plain,vote (5 neighbours),law,Without copies,macro-F1,1251,0.6352,0.4896,-0.1455,-0.1865,-0.073,worse
+network plain,vote (5 neighbours),law,Without Chemical,hit rate,864,0.8646,0.875,0.0104,-0.0116,0.0336,tie
+network plain,vote (5 neighbours),law,Without Chemical,macro-F1,864,0.5615,0.4251,-0.1364,-0.1769,-0.087,worse
+network plain,vote (5 neighbours),law,Without both,hit rate,737,0.8494,0.8684,0.019,-0.0068,0.0448,tie
+network plain,vote (5 neighbours),law,Without both,macro-F1,737,0.5583,0.4224,-0.1359,-0.1796,-0.0655,worse
+network plain,classifier balanced,danger,All,hit rate,1658,0.7823,0.8088,0.0265,0.0133,0.0416,better
+network plain,classifier balanced,danger,All,macro-F1,1658,0.4643,0.4278,-0.0365,-0.0697,0.0011,tie
+network plain,classifier balanced,danger,Without copies,hit rate,1251,0.7458,0.7818,0.036,0.0176,0.0528,better
+network plain,classifier balanced,danger,Without copies,macro-F1,1251,0.4616,0.4266,-0.035,-0.071,0.0024,tie
+network plain,classifier balanced,danger,Without Chemical,hit rate,864,0.6898,0.6887,-0.0012,-0.0231,0.0197,tie
+network plain,classifier balanced,danger,Without Chemical,macro-F1,864,0.4756,0.4136,-0.062,-0.1001,-0.0242,worse
+network plain,classifier balanced,danger,Without both,hit rate,737,0.6947,0.6947,0.0,-0.0258,0.0258,tie
+network plain,classifier balanced,danger,Without both,macro-F1,737,0.4782,0.417,-0.0612,-0.0972,-0.0173,worse
+network plain,classifier balanced,law,All,hit rate,1658,0.9041,0.9107,0.0066,-0.0054,0.0181,tie
+network plain,classifier balanced,law,All,macro-F1,1658,0.6217,0.4972,-0.1245,-0.1675,-0.0552,worse
+network plain,classifier balanced,law,Without copies,hit rate,1251,0.8769,0.8905,0.0136,-0.0024,0.028,tie
+network plain,classifier balanced,law,Without copies,macro-F1,1251,0.6129,0.4896,-0.1233,-0.1666,-0.0495,worse
+network plain,classifier balanced,law,Without Chemical,hit rate,864,0.8912,0.875,-0.0162,-0.0336,0.0,tie
+network plain,classifier balanced,law,Without Chemical,macro-F1,864,0.566,0.4251,-0.1409,-0.1936,-0.0745,worse
+network plain,classifier balanced,law,Without both,hit rate,737,0.8792,0.8684,-0.0109,-0.0299,0.0081,tie
+network plain,classifier balanced,law,Without both,macro-F1,737,0.5642,0.4224,-0.1418,-0.1949,-0.0692,worse
+network balanced,vote (5 neighbours),danger,All,hit rate,1658,0.813,0.7455,-0.0676,-0.0856,-0.0501,worse
+network balanced,vote (5 neighbours),danger,All,macro-F1,1658,0.4283,0.4236,-0.0047,-0.0384,0.0307,tie
+network balanced,vote (5 neighbours),danger,Without copies,hit rate,1251,0.789,0.6978,-0.0911,-0.1159,-0.0695,worse
+network balanced,vote (5 neighbours),danger,Without copies,macro-F1,1251,0.4297,0.4177,-0.012,-0.0471,0.0241,tie
+network balanced,vote (5 neighbours),danger,Without Chemical,hit rate,864,0.6852,0.6458,-0.0394,-0.066,-0.0127,worse
+network balanced,vote (5 neighbours),danger,Without Chemical,macro-F1,864,0.413,0.4388,0.0258,-0.0124,0.0633,tie
+network balanced,vote (5 neighbours),danger,Without both,hit rate,737,0.6934,0.6445,-0.0488,-0.0801,-0.019,worse
+network balanced,vote (5 neighbours),danger,Without both,macro-F1,737,0.4186,0.4381,0.0195,-0.0225,0.0575,tie
+network balanced,vote (5 neighbours),law,All,hit rate,1658,0.8987,0.8818,-0.0169,-0.0314,-0.0024,worse
+network balanced,vote (5 neighbours),law,All,macro-F1,1658,0.6451,0.5752,-0.07,-0.1089,-0.0393,worse
+network balanced,vote (5 neighbours),law,Without copies,hit rate,1251,0.8705,0.8497,-0.0208,-0.0392,0.0008,tie
+network balanced,vote (5 neighbours),law,Without copies,macro-F1,1251,0.6352,0.5761,-0.0591,-0.0954,-0.0288,worse
+network balanced,vote (5 neighbours),law,Without Chemical,hit rate,864,0.8646,0.8565,-0.0081,-0.0324,0.0174,tie
+network balanced,vote (5 neighbours),law,Without Chemical,macro-F1,864,0.5615,0.526,-0.0356,-0.0704,-0.017,worse
+network balanced,vote (5 neighbours),law,Without both,hit rate,737,0.8494,0.8426,-0.0068,-0.0366,0.0217,tie
+network balanced,vote (5 neighbours),law,Without both,macro-F1,737,0.5583,0.529,-0.0294,-0.0621,-0.0089,worse
+network balanced,classifier balanced,danger,All,hit rate,1658,0.7823,0.7455,-0.0368,-0.0495,-0.0241,worse
+network balanced,classifier balanced,danger,All,macro-F1,1658,0.4643,0.4236,-0.0407,-0.0617,-0.0159,worse
+network balanced,classifier balanced,danger,Without copies,hit rate,1251,0.7458,0.6978,-0.048,-0.0647,-0.0328,worse
+network balanced,classifier balanced,danger,Without copies,macro-F1,1251,0.4616,0.4177,-0.0439,-0.0656,-0.0208,worse
+network balanced,classifier balanced,danger,Without Chemical,hit rate,864,0.6898,0.6458,-0.044,-0.066,-0.0243,worse
+network balanced,classifier balanced,danger,Without Chemical,macro-F1,864,0.4756,0.4388,-0.0368,-0.0618,-0.011,worse
+network balanced,classifier balanced,danger,Without both,hit rate,737,0.6947,0.6445,-0.0502,-0.0747,-0.0271,worse
+network balanced,classifier balanced,danger,Without both,macro-F1,737,0.4782,0.4381,-0.0401,-0.0644,-0.0131,worse
+network balanced,classifier balanced,law,All,hit rate,1658,0.9041,0.8818,-0.0223,-0.032,-0.0127,worse
+network balanced,classifier balanced,law,All,macro-F1,1658,0.6217,0.5752,-0.0465,-0.0885,-0.0168,worse
+network balanced,classifier balanced,law,Without copies,hit rate,1251,0.8769,0.8497,-0.0272,-0.0408,-0.0144,worse
+network balanced,classifier balanced,law,Without copies,macro-F1,1251,0.6129,0.5761,-0.0368,-0.0743,-0.0057,worse
+network balanced,classifier balanced,law,Without Chemical,hit rate,864,0.8912,0.8565,-0.0347,-0.0521,-0.0174,worse
+network balanced,classifier balanced,law,Without Chemical,macro-F1,864,0.566,0.526,-0.0401,-0.0732,-0.0182,worse
+network balanced,classifier balanced,law,Without both,hit rate,737,0.8792,0.8426,-0.0366,-0.0556,-0.019,worse
+network balanced,classifier balanced,law,Without both,macro-F1,737,0.5642,0.529,-0.0352,-0.0684,-0.0147,worse

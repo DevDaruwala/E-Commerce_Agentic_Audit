@@ -1,0 +1,33 @@
+challenger,label,view,measure,rows,vote,classifier,difference,low,high,verdict
+classifier plain,danger,All,hit rate,1658,0.813,0.8076,-0.0054,-0.0199,0.0084,tie
+classifier plain,danger,All,macro-F1,1658,0.4283,0.39,-0.0383,-0.0706,-0.0061,worse
+classifier plain,danger,Without copies,hit rate,1251,0.789,0.7794,-0.0096,-0.0288,0.0072,tie
+classifier plain,danger,Without copies,macro-F1,1251,0.4297,0.3873,-0.0423,-0.076,-0.0117,worse
+classifier plain,danger,Without Chemical,hit rate,864,0.6852,0.6736,-0.0116,-0.0359,0.0127,tie
+classifier plain,danger,Without Chemical,macro-F1,864,0.413,0.3689,-0.0441,-0.0759,-0.0101,worse
+classifier plain,danger,Without both,hit rate,737,0.6934,0.6757,-0.0176,-0.0475,0.0122,tie
+classifier plain,danger,Without both,macro-F1,737,0.4186,0.3705,-0.0481,-0.0807,-0.0151,worse
+classifier plain,law,All,hit rate,1658,0.8987,0.9011,0.0024,-0.0115,0.0157,tie
+classifier plain,law,All,macro-F1,1658,0.6451,0.4598,-0.1853,-0.2312,-0.1251,worse
+classifier plain,law,Without copies,hit rate,1251,0.8705,0.8769,0.0064,-0.0104,0.0264,tie
+classifier plain,law,Without copies,macro-F1,1251,0.6352,0.4456,-0.1896,-0.2351,-0.1232,worse
+classifier plain,law,Without Chemical,hit rate,864,0.8646,0.8773,0.0127,-0.0116,0.037,tie
+classifier plain,law,Without Chemical,macro-F1,864,0.5615,0.391,-0.1705,-0.216,-0.128,worse
+classifier plain,law,Without both,hit rate,737,0.8494,0.8697,0.0204,-0.0068,0.0488,tie
+classifier plain,law,Without both,macro-F1,737,0.5583,0.3821,-0.1762,-0.2262,-0.1136,worse
+classifier balanced,danger,All,hit rate,1658,0.813,0.7823,-0.0308,-0.0489,-0.0139,worse
+classifier balanced,danger,All,macro-F1,1658,0.4283,0.4643,0.036,-0.0008,0.0685,tie
+classifier balanced,danger,Without copies,hit rate,1251,0.789,0.7458,-0.0432,-0.0671,-0.0232,worse
+classifier balanced,danger,Without copies,macro-F1,1251,0.4297,0.4616,0.0319,-0.0053,0.0654,tie
+classifier balanced,danger,Without Chemical,hit rate,864,0.6852,0.6898,0.0046,-0.0243,0.0336,tie
+classifier balanced,danger,Without Chemical,macro-F1,864,0.413,0.4756,0.0626,0.0257,0.0993,better
+classifier balanced,danger,Without both,hit rate,737,0.6934,0.6947,0.0014,-0.0299,0.0326,tie
+classifier balanced,danger,Without both,macro-F1,737,0.4186,0.4782,0.0596,0.0224,0.0986,better
+classifier balanced,law,All,hit rate,1658,0.8987,0.9041,0.0054,-0.0072,0.0193,tie
+classifier balanced,law,All,macro-F1,1658,0.6451,0.6217,-0.0234,-0.0625,0.0005,tie
+classifier balanced,law,Without copies,hit rate,1251,0.8705,0.8769,0.0064,-0.0104,0.0256,tie
+classifier balanced,law,Without copies,macro-F1,1251,0.6352,0.6129,-0.0223,-0.058,0.0046,tie
+classifier balanced,law,Without Chemical,hit rate,864,0.8646,0.8912,0.0266,0.0058,0.0486,better
+classifier balanced,law,Without Chemical,macro-F1,864,0.5615,0.566,0.0045,-0.033,0.0361,tie
+classifier balanced,law,Without both,hit rate,737,0.8494,0.8792,0.0299,0.0041,0.0557,better
+classifier balanced,law,Without both,macro-F1,737,0.5583,0.5642,0.0059,-0.0308,0.039,tie

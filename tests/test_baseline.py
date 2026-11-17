@@ -42,3 +42,54 @@ def test_vote_gives_an_empty_guess_when_no_neighbour_has_a_value():
     # Card 14 has no dangers and no laws.
     assert vote_guesses(np.array([[14]]), LIBRARY, "risk_types") == [[]]
     assert vote_guesses(np.array([[14]]), LIBRARY, "law_names") == [[]]
+
+
+# ---------------------------------------------------------------------------
+# S4 Block 4: the comparison with a margin of error.
+# ---------------------------------------------------------------------------
+import pytest
+
+from boxes.baseline import _macro_f1_of_rows, _tables_for, compare_methods
+from boxes.scorecard import macro_f1
+
+
+def _tiny_dev():
+    """40 made-up dev alerts: 10 of each mix of (copy or not) x (Chemical or not), so every view has rows."""
+    dev = []
+    for copy in (False, True):
+        for chemical in (False, True):
+            for i in range(10):
+                danger = "Chemical" if chemical else ("Fire" if i % 2 else "Choking")
+                dev.append({"risk_types": [danger], "law_names": ["Law A" if i % 2 else "Law B"],
+                            "same_words_in_library": copy})
+    return dev
+
+
+def test_fast_macro_f1_gives_the_same_number_as_the_scorecard():
+    guesses = [["Fire"], ["Fire"], ["Choking"], ["Chemical"]]
+    dev = [{"risk_types": t} for t in ([["Fire", "Injuries"], ["Choking"], ["Choking"], ["Chemical"]])]
+    T, P, _ = _tables_for(dev, guesses, "risk_types")
+    fast = _macro_f1_of_rows(T, P, np.arange(4))
+    assert fast == pytest.approx(macro_f1(guesses, [a["risk_types"] for a in dev]))
+    # A part of the rows: only types that are true in those rows are averaged, as in macro_f1.
+    rows = np.array([0, 1])
+    assert _macro_f1_of_rows(T, P, rows) == pytest.approx(
+        macro_f1([guesses[0], guesses[1]], [dev[0]["risk_types"], dev[1]["risk_types"]]))
+
+
+def test_compare_methods_says_better_when_the_challenger_is_right_and_the_base_is_wrong():
+    dev = _tiny_dev()
+    truth = {label: [list(a[label]) for a in dev] for label in ("risk_types", "law_names")}
+    wrong = {label: [["Nothing"] for _ in dev] for label in truth}   # a guess that is never true
+    table = compare_methods(dev, wrong, truth, n_boot=200)
+    assert len(table) == 16                                   # 2 labels x 4 views x 2 measures
+    assert (table["verdict"] == "better").all()
+    assert (table["classifier"] == 1.0).all() and (table["vote"] == 0.0).all()
+
+
+def test_compare_methods_says_tie_for_two_identical_methods():
+    dev = _tiny_dev()
+    same = {label: [list(a[label]) for a in dev] for label in ("risk_types", "law_names")}
+    table = compare_methods(dev, same, same, n_boot=200)
+    assert (table["difference"] == 0).all()
+    assert (table["verdict"] == "tie").all()
