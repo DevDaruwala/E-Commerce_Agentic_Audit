@@ -1,0 +1,193 @@
+challenger,against,label,view,measure,rows,other,challenger_score,difference,low,high,verdict
+fine-tuned plain,vote (5 neighbours),danger,All,hit rate,1658,0.813,0.8172,0.0042,-0.0103,0.0175,tie
+fine-tuned plain,vote (5 neighbours),danger,All,macro-F1,1658,0.4283,0.4236,-0.0047,-0.0301,0.0201,tie
+fine-tuned plain,vote (5 neighbours),danger,Without copies,hit rate,1251,0.789,0.793,0.004,-0.0136,0.0216,tie
+fine-tuned plain,vote (5 neighbours),danger,Without copies,macro-F1,1251,0.4297,0.4254,-0.0043,-0.0318,0.0213,tie
+fine-tuned plain,vote (5 neighbours),danger,Without Chemical,hit rate,864,0.6852,0.6944,0.0093,-0.0139,0.0324,tie
+fine-tuned plain,vote (5 neighbours),danger,Without Chemical,macro-F1,864,0.413,0.4109,-0.0021,-0.0296,0.0248,tie
+fine-tuned plain,vote (5 neighbours),danger,Without both,hit rate,737,0.6934,0.7015,0.0081,-0.0204,0.038,tie
+fine-tuned plain,vote (5 neighbours),danger,Without both,macro-F1,737,0.4186,0.4171,-0.0016,-0.0304,0.0272,tie
+fine-tuned plain,vote (5 neighbours),law,All,hit rate,1658,0.8987,0.9047,0.006,-0.0066,0.0187,tie
+fine-tuned plain,vote (5 neighbours),law,All,macro-F1,1658,0.6451,0.5346,-0.1106,-0.1533,-0.0702,worse
+fine-tuned plain,vote (5 neighbours),law,Without copies,hit rate,1251,0.8705,0.8825,0.012,-0.0032,0.0288,tie
+fine-tuned plain,vote (5 neighbours),law,Without copies,macro-F1,1251,0.6352,0.5264,-0.1087,-0.149,-0.0617,worse
+fine-tuned plain,vote (5 neighbours),law,Without Chemical,hit rate,864,0.8646,0.875,0.0104,-0.0116,0.0336,tie
+fine-tuned plain,vote (5 neighbours),law,Without Chemical,macro-F1,864,0.5615,0.4923,-0.0692,-0.1222,-0.0252,worse
+fine-tuned plain,vote (5 neighbours),law,Without both,hit rate,737,0.8494,0.8684,0.019,-0.0054,0.0434,tie
+fine-tuned plain,vote (5 neighbours),law,Without both,macro-F1,737,0.5583,0.4901,-0.0682,-0.1282,-0.0164,worse
+fine-tuned plain,classifier balanced,danger,All,hit rate,1658,0.7823,0.8172,0.035,0.0211,0.0501,better
+fine-tuned plain,classifier balanced,danger,All,macro-F1,1658,0.4643,0.4236,-0.0407,-0.0753,-0.0041,worse
+fine-tuned plain,classifier balanced,danger,Without copies,hit rate,1251,0.7458,0.793,0.0472,0.0272,0.0656,better
+fine-tuned plain,classifier balanced,danger,Without copies,macro-F1,1251,0.4616,0.4254,-0.0362,-0.0713,0.0036,tie
+fine-tuned plain,classifier balanced,danger,Without Chemical,hit rate,864,0.6898,0.6944,0.0046,-0.0185,0.0266,tie
+fine-tuned plain,classifier balanced,danger,Without Chemical,macro-F1,864,0.4756,0.4109,-0.0647,-0.1016,-0.0241,worse
+fine-tuned plain,classifier balanced,danger,Without both,hit rate,737,0.6947,0.7015,0.0068,-0.019,0.0326,tie
+fine-tuned plain,classifier balanced,danger,Without both,macro-F1,737,0.4782,0.4171,-0.0612,-0.0968,-0.0189,worse
+fine-tuned plain,classifier balanced,law,All,hit rate,1658,0.9041,0.9047,0.0006,-0.0115,0.0127,tie
+fine-tuned plain,classifier balanced,law,All,macro-F1,1658,0.6217,0.5346,-0.0871,-0.1324,-0.0399,worse
+fine-tuned plain,classifier balanced,law,Without copies,hit rate,1251,0.8769,0.8825,0.0056,-0.0104,0.0208,tie
+fine-tuned plain,classifier balanced,law,Without copies,macro-F1,1251,0.6129,0.5264,-0.0865,-0.1313,-0.0298,worse
+fine-tuned plain,classifier balanced,law,Without Chemical,hit rate,864,0.8912,0.875,-0.0162,-0.0359,0.0023,tie
+fine-tuned plain,classifier balanced,law,Without Chemical,macro-F1,864,0.566,0.4923,-0.0737,-0.1418,-0.0226,worse
+fine-tuned plain,classifier balanced,law,Without both,hit rate,737,0.8792,0.8684,-0.0109,-0.0339,0.0109,tie
+fine-tuned plain,classifier balanced,law,Without both,macro-F1,737,0.5642,0.4901,-0.0741,-0.1456,-0.0137,worse
+fine-tuned plain,network plain,danger,All,hit rate,1658,0.8088,0.8172,0.0084,-0.0006,0.0181,tie
+fine-tuned plain,network plain,danger,All,macro-F1,1658,0.4278,0.4236,-0.0042,-0.0266,0.0186,tie
+fine-tuned plain,network plain,danger,Without copies,hit rate,1251,0.7818,0.793,0.0112,-0.0016,0.024,tie
+fine-tuned plain,network plain,danger,Without copies,macro-F1,1251,0.4266,0.4254,-0.0012,-0.0217,0.0232,tie
+fine-tuned plain,network plain,danger,Without Chemical,hit rate,864,0.6887,0.6944,0.0058,-0.0093,0.022,tie
+fine-tuned plain,network plain,danger,Without Chemical,macro-F1,864,0.4136,0.4109,-0.0027,-0.0248,0.0202,tie
+fine-tuned plain,network plain,danger,Without both,hit rate,737,0.6947,0.7015,0.0068,-0.0122,0.0271,tie
+fine-tuned plain,network plain,danger,Without both,macro-F1,737,0.417,0.4171,0.0001,-0.0232,0.0253,tie
+fine-tuned plain,network plain,law,All,hit rate,1658,0.9107,0.9047,-0.006,-0.0157,0.0036,tie
+fine-tuned plain,network plain,law,All,macro-F1,1658,0.4972,0.5346,0.0373,-0.012,0.0508,tie
+fine-tuned plain,network plain,law,Without copies,hit rate,1251,0.8905,0.8825,-0.008,-0.02,0.004,tie
+fine-tuned plain,network plain,law,Without copies,macro-F1,1251,0.4896,0.5264,0.0368,-0.0135,0.05,tie
+fine-tuned plain,network plain,law,Without Chemical,hit rate,864,0.875,0.875,0.0,-0.015,0.0139,tie
+fine-tuned plain,network plain,law,Without Chemical,macro-F1,864,0.4251,0.4923,0.0672,-0.0024,0.1022,tie
+fine-tuned plain,network plain,law,Without both,hit rate,737,0.8684,0.8684,0.0,-0.0163,0.0149,tie
+fine-tuned plain,network plain,law,Without both,macro-F1,737,0.4224,0.4901,0.0677,-0.0018,0.1026,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,All,hit rate,1658,0.813,0.8191,0.006,-0.003,0.0157,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,All,macro-F1,1658,0.4283,0.4432,0.0148,-0.0085,0.0393,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,Without copies,hit rate,1251,0.789,0.797,0.008,-0.004,0.0208,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,Without copies,macro-F1,1251,0.4297,0.4456,0.0159,-0.0079,0.0426,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,Without Chemical,hit rate,864,0.6852,0.6968,0.0116,-0.0081,0.029,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,Without Chemical,macro-F1,864,0.413,0.4296,0.0166,-0.0087,0.042,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,Without both,hit rate,737,0.6934,0.7069,0.0136,-0.0081,0.0353,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),danger,Without both,macro-F1,737,0.4186,0.4363,0.0176,-0.0079,0.0459,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,All,hit rate,1658,0.8987,0.9065,0.0078,0.0,0.0163,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,All,macro-F1,1658,0.6451,0.6552,0.01,-0.0,0.0243,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,Without copies,hit rate,1251,0.8705,0.8809,0.0104,-0.0016,0.0216,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,Without copies,macro-F1,1251,0.6352,0.6456,0.0104,-0.0037,0.0284,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,Without Chemical,hit rate,864,0.8646,0.8704,0.0058,-0.0069,0.0185,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,Without Chemical,macro-F1,864,0.5615,0.5618,0.0003,-0.0089,0.01,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,Without both,hit rate,737,0.8494,0.8562,0.0068,-0.0081,0.0217,tie
+vote on fine-tuned plain numbers,vote (5 neighbours),law,Without both,macro-F1,737,0.5583,0.5591,0.0008,-0.0182,0.0188,tie
+vote on fine-tuned plain numbers,classifier balanced,danger,All,hit rate,1658,0.7823,0.8191,0.0368,0.0205,0.0543,better
+vote on fine-tuned plain numbers,classifier balanced,danger,All,macro-F1,1658,0.4643,0.4432,-0.0211,-0.0544,0.0133,tie
+vote on fine-tuned plain numbers,classifier balanced,danger,Without copies,hit rate,1251,0.7458,0.797,0.0512,0.0296,0.0743,better
+vote on fine-tuned plain numbers,classifier balanced,danger,Without copies,macro-F1,1251,0.4616,0.4456,-0.016,-0.0479,0.0177,tie
+vote on fine-tuned plain numbers,classifier balanced,danger,Without Chemical,hit rate,864,0.6898,0.6968,0.0069,-0.0209,0.0347,tie
+vote on fine-tuned plain numbers,classifier balanced,danger,Without Chemical,macro-F1,864,0.4756,0.4296,-0.046,-0.0823,-0.0105,worse
+vote on fine-tuned plain numbers,classifier balanced,danger,Without both,hit rate,737,0.6947,0.7069,0.0122,-0.019,0.0448,tie
+vote on fine-tuned plain numbers,classifier balanced,danger,Without both,macro-F1,737,0.4782,0.4363,-0.0419,-0.0786,-0.0027,worse
+vote on fine-tuned plain numbers,classifier balanced,law,All,hit rate,1658,0.9041,0.9065,0.0024,-0.0103,0.0145,tie
+vote on fine-tuned plain numbers,classifier balanced,law,All,macro-F1,1658,0.6217,0.6552,0.0335,0.0099,0.0744,better
+vote on fine-tuned plain numbers,classifier balanced,law,Without copies,hit rate,1251,0.8769,0.8809,0.004,-0.0128,0.0192,tie
+vote on fine-tuned plain numbers,classifier balanced,law,Without copies,macro-F1,1251,0.6129,0.6456,0.0327,0.0075,0.071,better
+vote on fine-tuned plain numbers,classifier balanced,law,Without Chemical,hit rate,864,0.8912,0.8704,-0.0208,-0.0417,0.0,tie
+vote on fine-tuned plain numbers,classifier balanced,law,Without Chemical,macro-F1,864,0.566,0.5618,-0.0042,-0.0361,0.0341,tie
+vote on fine-tuned plain numbers,classifier balanced,law,Without both,hit rate,737,0.8792,0.8562,-0.0231,-0.0489,0.0014,tie
+vote on fine-tuned plain numbers,classifier balanced,law,Without both,macro-F1,737,0.5642,0.5591,-0.005,-0.0428,0.0335,tie
+vote on fine-tuned plain numbers,network plain,danger,All,hit rate,1658,0.8088,0.8191,0.0103,-0.0036,0.0247,tie
+vote on fine-tuned plain numbers,network plain,danger,All,macro-F1,1658,0.4278,0.4432,0.0153,-0.0166,0.0475,tie
+vote on fine-tuned plain numbers,network plain,danger,Without copies,hit rate,1251,0.7818,0.797,0.0152,-0.004,0.0344,tie
+vote on fine-tuned plain numbers,network plain,danger,Without copies,macro-F1,1251,0.4266,0.4456,0.019,-0.0161,0.0515,tie
+vote on fine-tuned plain numbers,network plain,danger,Without Chemical,hit rate,864,0.6887,0.6968,0.0081,-0.0139,0.0301,tie
+vote on fine-tuned plain numbers,network plain,danger,Without Chemical,macro-F1,864,0.4136,0.4296,0.016,-0.0186,0.0503,tie
+vote on fine-tuned plain numbers,network plain,danger,Without both,hit rate,737,0.6947,0.7069,0.0122,-0.0149,0.0421,tie
+vote on fine-tuned plain numbers,network plain,danger,Without both,macro-F1,737,0.417,0.4363,0.0193,-0.0149,0.0557,tie
+vote on fine-tuned plain numbers,network plain,law,All,hit rate,1658,0.9107,0.9065,-0.0042,-0.0157,0.0084,tie
+vote on fine-tuned plain numbers,network plain,law,All,macro-F1,1658,0.4972,0.6552,0.1579,0.0944,0.1994,better
+vote on fine-tuned plain numbers,network plain,law,Without copies,hit rate,1251,0.8905,0.8809,-0.0096,-0.0272,0.0072,tie
+vote on fine-tuned plain numbers,network plain,law,Without copies,macro-F1,1251,0.4896,0.6456,0.156,0.0876,0.1972,better
+vote on fine-tuned plain numbers,network plain,law,Without Chemical,hit rate,864,0.875,0.8704,-0.0046,-0.0266,0.0185,tie
+vote on fine-tuned plain numbers,network plain,law,Without Chemical,macro-F1,864,0.4251,0.5618,0.1367,0.0892,0.1764,better
+vote on fine-tuned plain numbers,network plain,law,Without both,hit rate,737,0.8684,0.8562,-0.0122,-0.038,0.0109,tie
+vote on fine-tuned plain numbers,network plain,law,Without both,macro-F1,737,0.4224,0.5591,0.1367,0.0692,0.179,better
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,All,hit rate,1658,0.813,0.804,-0.009,-0.0259,0.0078,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,All,macro-F1,1658,0.4283,0.4485,0.0202,-0.0035,0.0441,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,Without copies,hit rate,1251,0.789,0.781,-0.008,-0.0264,0.0096,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,Without copies,macro-F1,1251,0.4297,0.4379,0.0082,-0.0179,0.0332,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,Without Chemical,hit rate,864,0.6852,0.6933,0.0081,-0.0208,0.0394,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,Without Chemical,macro-F1,864,0.413,0.4397,0.0267,-0.0,0.0534,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,Without both,hit rate,737,0.6934,0.7096,0.0163,-0.0136,0.0448,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),danger,Without both,macro-F1,737,0.4186,0.4329,0.0143,-0.0123,0.0402,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),law,All,hit rate,1658,0.8987,0.9053,0.0066,-0.0054,0.0187,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),law,All,macro-F1,1658,0.6451,0.5367,-0.1084,-0.1618,-0.0801,worse
+"fine-tuned weights, cap 10",vote (5 neighbours),law,Without copies,hit rate,1251,0.8705,0.8833,0.0128,-0.0032,0.0296,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),law,Without copies,macro-F1,1251,0.6352,0.5282,-0.1069,-0.1644,-0.0656,worse
+"fine-tuned weights, cap 10",vote (5 neighbours),law,Without Chemical,hit rate,864,0.8646,0.875,0.0104,-0.0116,0.0347,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),law,Without Chemical,macro-F1,864,0.5615,0.4917,-0.0699,-0.1332,-0.0455,worse
+"fine-tuned weights, cap 10",vote (5 neighbours),law,Without both,hit rate,737,0.8494,0.8684,0.019,-0.0068,0.0448,tie
+"fine-tuned weights, cap 10",vote (5 neighbours),law,Without both,macro-F1,737,0.5583,0.4894,-0.0689,-0.1378,-0.0291,worse
+"fine-tuned weights, cap 10",classifier balanced,danger,All,hit rate,1658,0.7823,0.804,0.0217,0.0054,0.0386,better
+"fine-tuned weights, cap 10",classifier balanced,danger,All,macro-F1,1658,0.4643,0.4485,-0.0158,-0.0509,0.0187,tie
+"fine-tuned weights, cap 10",classifier balanced,danger,Without copies,hit rate,1251,0.7458,0.781,0.0352,0.0184,0.0528,better
+"fine-tuned weights, cap 10",classifier balanced,danger,Without copies,macro-F1,1251,0.4616,0.4379,-0.0237,-0.057,0.0103,tie
+"fine-tuned weights, cap 10",classifier balanced,danger,Without Chemical,hit rate,864,0.6898,0.6933,0.0035,-0.0231,0.0301,tie
+"fine-tuned weights, cap 10",classifier balanced,danger,Without Chemical,macro-F1,864,0.4756,0.4397,-0.0359,-0.073,0.0006,tie
+"fine-tuned weights, cap 10",classifier balanced,danger,Without both,hit rate,737,0.6947,0.7096,0.0149,-0.0095,0.0393,tie
+"fine-tuned weights, cap 10",classifier balanced,danger,Without both,macro-F1,737,0.4782,0.4329,-0.0453,-0.0806,-0.0096,worse
+"fine-tuned weights, cap 10",classifier balanced,law,All,hit rate,1658,0.9041,0.9053,0.0012,-0.0103,0.0121,tie
+"fine-tuned weights, cap 10",classifier balanced,law,All,macro-F1,1658,0.6217,0.5367,-0.085,-0.1388,-0.0554,worse
+"fine-tuned weights, cap 10",classifier balanced,law,Without copies,hit rate,1251,0.8769,0.8833,0.0064,-0.008,0.02,tie
+"fine-tuned weights, cap 10",classifier balanced,law,Without copies,macro-F1,1251,0.6129,0.5282,-0.0847,-0.1394,-0.0365,worse
+"fine-tuned weights, cap 10",classifier balanced,law,Without Chemical,hit rate,864,0.8912,0.875,-0.0162,-0.0347,0.0012,tie
+"fine-tuned weights, cap 10",classifier balanced,law,Without Chemical,macro-F1,864,0.566,0.4917,-0.0744,-0.1482,-0.0337,worse
+"fine-tuned weights, cap 10",classifier balanced,law,Without both,hit rate,737,0.8792,0.8684,-0.0109,-0.0326,0.0095,tie
+"fine-tuned weights, cap 10",classifier balanced,law,Without both,macro-F1,737,0.5642,0.4894,-0.0747,-0.1515,-0.021,worse
+"fine-tuned weights, cap 10",network plain,danger,All,hit rate,1658,0.8088,0.804,-0.0048,-0.0193,0.009,tie
+"fine-tuned weights, cap 10",network plain,danger,All,macro-F1,1658,0.4278,0.4485,0.0207,-0.004,0.0466,tie
+"fine-tuned weights, cap 10",network plain,danger,Without copies,hit rate,1251,0.7818,0.781,-0.0008,-0.0136,0.0112,tie
+"fine-tuned weights, cap 10",network plain,danger,Without copies,macro-F1,1251,0.4266,0.4379,0.0113,-0.0144,0.0405,tie
+"fine-tuned weights, cap 10",network plain,danger,Without Chemical,hit rate,864,0.6887,0.6933,0.0046,-0.0174,0.0278,tie
+"fine-tuned weights, cap 10",network plain,danger,Without Chemical,macro-F1,864,0.4136,0.4397,0.0261,-0.0013,0.0518,tie
+"fine-tuned weights, cap 10",network plain,danger,Without both,hit rate,737,0.6947,0.7096,0.0149,-0.0041,0.0353,tie
+"fine-tuned weights, cap 10",network plain,danger,Without both,macro-F1,737,0.417,0.4329,0.0159,-0.0116,0.0435,tie
+"fine-tuned weights, cap 10",network plain,law,All,hit rate,1658,0.9107,0.9053,-0.0054,-0.0139,0.003,tie
+"fine-tuned weights, cap 10",network plain,law,All,macro-F1,1658,0.4972,0.5367,0.0395,-0.0415,0.0629,tie
+"fine-tuned weights, cap 10",network plain,law,Without copies,hit rate,1251,0.8905,0.8833,-0.0072,-0.0184,0.0032,tie
+"fine-tuned weights, cap 10",network plain,law,Without copies,macro-F1,1251,0.4896,0.5282,0.0386,-0.0408,0.0605,tie
+"fine-tuned weights, cap 10",network plain,law,Without Chemical,hit rate,864,0.875,0.875,0.0,-0.0127,0.0127,tie
+"fine-tuned weights, cap 10",network plain,law,Without Chemical,macro-F1,864,0.4251,0.4917,0.0665,-0.0137,0.1047,tie
+"fine-tuned weights, cap 10",network plain,law,Without both,hit rate,737,0.8684,0.8684,0.0,-0.0163,0.0149,tie
+"fine-tuned weights, cap 10",network plain,law,Without both,macro-F1,737,0.4224,0.4894,0.067,-0.0203,0.1018,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,All,hit rate,1658,0.813,0.8215,0.0084,-0.0024,0.0205,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,All,macro-F1,1658,0.4283,0.4511,0.0227,-0.0032,0.0485,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,Without copies,hit rate,1251,0.789,0.7986,0.0096,-0.004,0.0232,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,Without copies,macro-F1,1251,0.4297,0.4528,0.0232,-0.0045,0.0535,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,Without Chemical,hit rate,864,0.6852,0.7014,0.0162,-0.0047,0.037,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,Without Chemical,macro-F1,864,0.413,0.4361,0.0231,-0.0052,0.0517,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,Without both,hit rate,737,0.6934,0.7096,0.0163,-0.0081,0.0393,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),danger,Without both,macro-F1,737,0.4186,0.4421,0.0235,-0.0082,0.0547,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,All,hit rate,1658,0.8987,0.9053,0.0066,-0.0018,0.0151,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,All,macro-F1,1658,0.6451,0.647,0.0018,-0.0222,0.018,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,Without copies,hit rate,1251,0.8705,0.8817,0.0112,0.0,0.0224,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,Without copies,macro-F1,1251,0.6352,0.6486,0.0134,0.0019,0.0305,better
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,Without Chemical,hit rate,864,0.8646,0.8657,0.0012,-0.0127,0.0162,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,Without Chemical,macro-F1,864,0.5615,0.5527,-0.0088,-0.0299,0.0045,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,Without both,hit rate,737,0.8494,0.8548,0.0054,-0.0095,0.0204,tie
+"vote on fine-tuned weights, cap 10 numbers",vote (5 neighbours),law,Without both,macro-F1,737,0.5583,0.562,0.0037,-0.0097,0.0207,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,All,hit rate,1658,0.7823,0.8215,0.0392,0.0235,0.0561,better
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,All,macro-F1,1658,0.4643,0.4511,-0.0132,-0.0459,0.02,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,Without copies,hit rate,1251,0.7458,0.7986,0.0528,0.0328,0.0736,better
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,Without copies,macro-F1,1251,0.4616,0.4528,-0.0087,-0.0427,0.0262,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,Without Chemical,hit rate,864,0.6898,0.7014,0.0116,-0.015,0.0394,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,Without Chemical,macro-F1,864,0.4756,0.4361,-0.0395,-0.0774,-0.0039,worse
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,Without both,hit rate,737,0.6947,0.7096,0.0149,-0.0163,0.0448,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,danger,Without both,macro-F1,737,0.4782,0.4421,-0.0361,-0.0741,0.0022,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,All,hit rate,1658,0.9041,0.9053,0.0012,-0.0115,0.0139,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,All,macro-F1,1658,0.6217,0.647,0.0253,-0.0062,0.0648,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,Without copies,hit rate,1251,0.8769,0.8817,0.0048,-0.0128,0.0216,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,Without copies,macro-F1,1251,0.6129,0.6486,0.0357,0.0118,0.0751,better
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,Without Chemical,hit rate,864,0.8912,0.8657,-0.0255,-0.0475,-0.0046,worse
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,Without Chemical,macro-F1,864,0.566,0.5527,-0.0133,-0.0509,0.0244,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,Without both,hit rate,737,0.8792,0.8548,-0.0244,-0.0488,0.0,tie
+"vote on fine-tuned weights, cap 10 numbers",classifier balanced,law,Without both,macro-F1,737,0.5642,0.562,-0.0022,-0.0382,0.0366,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,All,hit rate,1658,0.8088,0.8215,0.0127,-0.0012,0.0271,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,All,macro-F1,1658,0.4278,0.4511,0.0232,-0.0106,0.0554,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,Without copies,hit rate,1251,0.7818,0.7986,0.0168,-0.0016,0.036,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,Without copies,macro-F1,1251,0.4266,0.4528,0.0262,-0.0089,0.06,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,Without Chemical,hit rate,864,0.6887,0.7014,0.0127,-0.0104,0.0347,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,Without Chemical,macro-F1,864,0.4136,0.4361,0.0225,-0.013,0.0564,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,Without both,hit rate,737,0.6947,0.7096,0.0149,-0.0122,0.0421,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,danger,Without both,macro-F1,737,0.417,0.4421,0.0252,-0.0127,0.0632,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,All,hit rate,1658,0.9107,0.9053,-0.0054,-0.0169,0.0066,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,All,macro-F1,1658,0.4972,0.647,0.1497,0.0831,0.1926,better
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,Without copies,hit rate,1251,0.8905,0.8817,-0.0088,-0.0248,0.0072,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,Without copies,macro-F1,1251,0.4896,0.6486,0.159,0.0893,0.2021,better
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,Without Chemical,hit rate,864,0.875,0.8657,-0.0093,-0.0301,0.0127,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,Without Chemical,macro-F1,864,0.4251,0.5527,0.1276,0.0696,0.1679,better
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,Without both,hit rate,737,0.8684,0.8548,-0.0136,-0.038,0.0122,tie
+"vote on fine-tuned weights, cap 10 numbers",network plain,law,Without both,macro-F1,737,0.4224,0.562,0.1396,0.0718,0.1813,better

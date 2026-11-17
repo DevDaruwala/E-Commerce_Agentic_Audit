@@ -1,0 +1,45 @@
+method,seed,view,rows,danger_hit_rate,danger_macro_f1,law_hit_rate,law_macro_f1
+fine-tuned plain,0,All,1658,0.8172,0.4236,0.9047,0.5346
+fine-tuned plain,0,Without copies,1251,0.793,0.4254,0.8825,0.5264
+fine-tuned plain,0,Without Chemical,864,0.6944,0.4109,0.875,0.4923
+fine-tuned plain,0,Without both,737,0.7015,0.4171,0.8684,0.4901
+vote on fine-tuned plain numbers,0,All,1658,0.8191,0.4432,0.9065,0.6552
+vote on fine-tuned plain numbers,0,Without copies,1251,0.797,0.4456,0.8809,0.6456
+vote on fine-tuned plain numbers,0,Without Chemical,864,0.6968,0.4296,0.8704,0.5618
+vote on fine-tuned plain numbers,0,Without both,737,0.7069,0.4363,0.8562,0.5591
+fine-tuned plain,1,All,1658,0.8154,0.4513,0.9047,0.5306
+fine-tuned plain,1,Without copies,1251,0.7906,0.4504,0.8825,0.5221
+fine-tuned plain,1,Without Chemical,864,0.6921,0.4378,0.8715,0.4641
+fine-tuned plain,1,Without both,737,0.6988,0.4414,0.8643,0.4614
+fine-tuned plain,2,All,1658,0.8227,0.4505,0.9053,0.5309
+fine-tuned plain,2,Without copies,1251,0.8002,0.4488,0.8833,0.5226
+fine-tuned plain,2,Without Chemical,864,0.7083,0.4387,0.8727,0.4881
+fine-tuned plain,2,Without both,737,0.7178,0.4411,0.8657,0.4857
+"fine-tuned weights, cap 10",0,All,1658,0.804,0.4485,0.9053,0.5367
+"fine-tuned weights, cap 10",0,Without copies,1251,0.781,0.4379,0.8833,0.5282
+"fine-tuned weights, cap 10",0,Without Chemical,864,0.6933,0.4397,0.875,0.4917
+"fine-tuned weights, cap 10",0,Without both,737,0.7096,0.4329,0.8684,0.4894
+"vote on fine-tuned weights, cap 10 numbers",0,All,1658,0.8215,0.4511,0.9053,0.647
+"vote on fine-tuned weights, cap 10 numbers",0,Without copies,1251,0.7986,0.4528,0.8817,0.6486
+"vote on fine-tuned weights, cap 10 numbers",0,Without Chemical,864,0.7014,0.4361,0.8657,0.5527
+"vote on fine-tuned weights, cap 10 numbers",0,Without both,737,0.7096,0.4421,0.8548,0.562
+"fine-tuned weights, cap 10",1,All,1658,0.8142,0.4327,0.9023,0.5275
+"fine-tuned weights, cap 10",1,Without copies,1251,0.789,0.4324,0.8793,0.5183
+"fine-tuned weights, cap 10",1,Without Chemical,864,0.7095,0.418,0.8657,0.4777
+"fine-tuned weights, cap 10",1,Without both,737,0.7191,0.4224,0.8575,0.4741
+"fine-tuned weights, cap 10",2,All,1658,0.8094,0.4417,0.9119,0.5036
+"fine-tuned weights, cap 10",2,Without copies,1251,0.785,0.4404,0.8929,0.4961
+"fine-tuned weights, cap 10",2,Without Chemical,864,0.706,0.431,0.8819,0.4549
+"fine-tuned weights, cap 10",2,Without both,737,0.7191,0.4344,0.8779,0.4535
+vote (5 neighbours),0,All,1658,0.813,0.4283,0.8987,0.6451
+vote (5 neighbours),0,Without copies,1251,0.789,0.4297,0.8705,0.6352
+vote (5 neighbours),0,Without Chemical,864,0.6852,0.413,0.8646,0.5615
+vote (5 neighbours),0,Without both,737,0.6934,0.4186,0.8494,0.5583
+classifier balanced,0,All,1658,0.7823,0.4643,0.9041,0.6217
+classifier balanced,0,Without copies,1251,0.7458,0.4616,0.8769,0.6129
+classifier balanced,0,Without Chemical,864,0.6898,0.4756,0.8912,0.566
+classifier balanced,0,Without both,737,0.6947,0.4782,0.8792,0.5642
+network plain,0,All,1658,0.8088,0.4278,0.9107,0.4972
+network plain,0,Without copies,1251,0.7818,0.4266,0.8905,0.4896
+network plain,0,Without Chemical,864,0.6887,0.4136,0.875,0.4251
+network plain,0,Without both,737,0.6947,0.417,0.8684,0.4224
