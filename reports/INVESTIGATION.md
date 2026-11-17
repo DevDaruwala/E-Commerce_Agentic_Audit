@@ -36,6 +36,9 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
 | I-20 | Before the classifier: clean old split files and build one honest scorecard; the rest can wait (who does what, session plan and gates inside) | High | open |
 | I-21 | The general safety law has two names (old Directive, new Regulation), so right answers get marked wrong | High | fixed |
 | I-22 | Thin descriptions (text that only repeats the product name) score lower | Medium | open |
+| I-23 | Showing rare types more often in training (oversampling) is the one network change that clearly helps, and only on law | High | explained |
+| I-24 | Fine-tuning the bge encoder improves the library's validation part but not dev | Medium | explained |
+| I-25 | The right danger is usually among the 5 neighbours, but the majority vote does not pick it (Fire: there 80% of the time, picked 9%) | High | open |
 
 ---
 
@@ -539,3 +542,108 @@ collection is named. Source run: `reports/probe.pdf`, built 2026-11-10 21:39.
   written as one line (see I-01, I-19).
 - **Next check:** in the scorecard (S2), also report the score with and without thin
   alerts. Later, mark thin alerts as low confidence and let Gemini or a human decide.
+
+## I-23 Showing rare types more often in training (oversampling) is the one network change that clearly helps, and only on law
+- **Status:** explained · **Severity:** High
+- **Where we found it:** the network improvement runs (2026-11-12): `boxes/improve_network.py`
+  (screening of ~40 ideas, 5 seeds each, library validation part only) and
+  `boxes/improve_final.py` (dev, once per candidate). Files: `reports/improve_screen_summary.csv`,
+  `reports/improve_final_validation.csv`, `reports/improve_final_dev_scores.csv`,
+  `reports/improve_final_dev_vs_others.csv`. Related: I-03, I-04.
+- **What we found:**
+  - On the library's validation part, the plain network scores 0.5934 (mean of danger and law
+    macro-F1), and its own seed-to-seed wobble is 0.007. "Oversample rare 0.5" scores 0.6984
+    (+0.105). Nothing else comes close. More text fields, hidden size, dropout, learning rate,
+    focal loss and weight caps all gain about 0 or lose.
+  - On dev ("All" view), candidate A (the winning setting, one network): danger hit 0.8022,
+    danger macro-F1 0.4519, law hit 0.9198, law macro-F1 0.6449.
+  - Against the old plain network, A is **better** on law macro-F1 in all 4 views, and on law hit
+    rate in "Without Chemical" and "Without both". Against the vote it is better only on **law
+    hit rate** (4 of 16 checks). The other 12 are ties, so danger did not move.
+  - Undersampling Chemical (removing alerts) was worse than the vote on danger and law macro-F1
+    (`reports/undersample_vs_others.csv`).
+- **The metric in plain words:** oversampling = during training, alerts with a rare danger or law
+  are shown to the network more often (as extra copies). Nothing is deleted. 0.5 is a gentle
+  version, halfway between "as in the data" and "every type equally often".
+- **Real example:** `reports/improve_final_dev_vs_others.csv`, row "A: winning setting, one
+  network" against "network plain", law, All, macro-F1. The old network has 0.4972, A has 0.6449.
+  The difference is +0.1477, with a 95% interval of 0.0878 to 0.1906, so: better.
+- **Why it might be:** many laws are rare. The plain network almost never guessed them, so its
+  law macro-F1 was low. Oversampling makes it see them often enough to learn them. For danger,
+  the wrong guesses come mostly from the decision step (see I-25), which oversampling does not
+  change much.
+- **Next check:** none for now. Network A and the vote are frozen as the Phase 1 baselines
+  (`reports/SCOREBOARD.md`).
+
+## I-24 Fine-tuning the bge encoder improves the library's validation part but not dev
+- **Status:** explained (likely) · **Severity:** Medium
+- **Where we found it:** `boxes/finetune.py` (2026-11-12); `reports/finetune_recipes.csv`,
+  `reports/finetune_scores.csv`, `reports/finetune_vs_others.csv`. Related: I-23.
+- **What we found:**
+  - Recipe choice, on the library's validation part only: "random heads" was slow (danger
+    macro-F1 0.4741 after 6 epochs). "LP-FT" starts at the frozen network's level (0.5421) and
+    rises to 0.5587 after 4 epochs. LP-FT was picked.
+  - On dev (2 settings × 3 seeds), "fine-tuned plain" seed 0 against the frozen plain network:
+    16 ties, 0 better, 0 worse. Against the vote: 12 ties, 4 worse (all law macro-F1).
+  - The vote on the fine-tuned numbers was a tie with the original vote in all 16 checks, but
+    every difference pointed up (law macro-F1 0.6552 against 0.6451).
+  - Cost: about 42 seconds per epoch on the RTX 4050, about 20 minutes per run.
+  - A real bug was found and fixed on the way: the shared, cached bge model would have been
+    changed by training. It now trains a copy (`build_model`, with a test).
+- **The metric in plain words:** fine-tuning = we let the encoder's own ~110 million numbers
+  change during training, instead of keeping it frozen. LP-FT = first train only the two
+  answer heads, then train everything with small steps.
+- **Real example:** `reports/finetune_vs_others.csv`, row "fine-tuned plain" against "vote (5
+  neighbours)", law, All, macro-F1: 0.5346 against 0.6451, difference −0.1106 (interval −0.1533 to
+  −0.0702), so: worse.
+- **Why it might be:** guess: dev is newer than the library and slightly different (I-06), so the
+  validation gain is partly fitting the library. Fine-tuning was also never tried together with
+  oversampling (I-23 came later).
+- **Next check:** not now. If we come back to the models: fine-tuning + oversampling 0.5, one
+  run, chosen on the validation part.
+
+## I-25 The right danger is usually among the 5 neighbours, but the majority vote does not pick it
+- **Status:** open · **Severity:** High
+- **Where we found it:** our read-only check on 2026-11-17 with all 1,658 dev alerts and their
+  nearest library alerts (bge plain). The scripts (`diag.py`, `diag2.py`, `diag3.py`) are in the
+  session scratchpad, not in the repo yet. Inputs: `data/splits/`, `data/embeddings/` and the
+  saved dev query numbers in `reports/probe_results/cache/`. Related: I-04, I-19, I-22.
+- **What we found:**
+
+  | Check (dev) | Number |
+  |---|---|
+  | Vote today | hit 0.813, macro-F1 0.428 |
+  | A true danger is somewhere among the 5 neighbours | 0.934 |
+  | ... among the 20 neighbours | 0.973 |
+  | Best possible for any one-guess method that reads only the text | 0.974 |
+
+  | Danger | Dev alerts | Vote picks it | Among the 5 neighbours | Vote F1 |
+  |---|---|---|---|---|
+  | Fire | 148 | 0.09 | 0.80 | 0.15 |
+  | Burns | 38 | 0.13 | 0.68 | 0.17 |
+  | Damage to hearing | 14 | 0.00 | 0.86 | 0.00 |
+  | Choking | 211 | 0.70 | 0.91 | 0.77 |
+  | Cuts | 16 | 0.06 | 0.06 | 0.09 |
+  | Asphyxiation | 8 | 0.00 | 0.00 | 0.00 |
+
+  - The same happens inside the library (each alert against library neighbours, its own twin
+    group skipped): Fire is picked 12% of the time. So it is not a dev accident.
+  - How split the vote is predicts the error. All 5 neighbours agree: hit 0.94 (1,068 alerts).
+    4 agree: 0.68. 3: 0.57. 2: 0.33.
+  - **Correction:** we said earlier "3,000+ near-identical texts with different dangers". That
+    was wrong. The library has 880 alerts whose exact text appears with a different danger list
+    (48 texts), and 930 alerts with a 0.95+ neighbour that shares no danger (764 of them Motor
+    vehicles).
+- **The metric in plain words:** "among the 5 neighbours" = at least one of the 5 closest old
+  alerts has the true danger. If a perfect judge chose from those 5, it would reach 0.934. The vote
+  reaches 0.813, so about 12 points are lost in the choosing, not in the search.
+- **Real example:** dev alert 12450 (SR/02809/25), "Wall socket", danger Fire (poor insulation
+  between circuits). Its 5 neighbours have Electric shock + Fire, Electric shock, Electric shock,
+  Electric shock, Electric shock. Fire gets 1 vote and Electric shock 5, so the vote says
+  Electric shock and is marked wrong.
+- **Why it might be:** Fire usually travels with a more common danger (Electric shock for
+  appliances, Injuries for cars). Neighbours that list both give a vote to both, and the common
+  one always wins. The defect that decides the danger is written in the risk text, which the
+  query does not have but the neighbours do.
+- **Next check:** S7. Let Gemini read the product plus the 5 neighbours **with their risk texts**,
+  first on library-validation alerts with a split vote. Compare with the vote on the same alerts.
