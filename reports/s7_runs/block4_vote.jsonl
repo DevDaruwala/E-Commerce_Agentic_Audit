@@ -1,0 +1,100 @@
+{"alert_id": 1625, "neighbour_ids": [812, 989, 1811, 5307, 1618], "route": "llm", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.205}
+{"alert_id": 590, "neighbour_ids": [312, 314, 317, 318, 320], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.01}
+{"alert_id": 8636, "neighbour_ids": [11501, 16587, 176, 516, 607], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.007}
+{"alert_id": 10898, "neighbour_ids": [10897, 4106, 3351, 4188, 4194], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 1873, "neighbour_ids": [1720, 1550, 1552, 2038, 8416], "route": "vote", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.199}
+{"alert_id": 11981, "neighbour_ids": [2940, 7020, 3591, 5611, 6886], "route": "llm", "risk_types": ["Strangulation"], "law_names": ["General Product Safety (GPSD/GPSR)"], "seconds": 0.008}
+{"alert_id": 6946, "neighbour_ids": [11297, 6188, 11780, 10951, 6189], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.029}
+{"alert_id": 8547, "neighbour_ids": [4149, 9613, 9743, 4278, 5140], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.027}
+{"alert_id": 623, "neighbour_ids": [286, 6426, 3974, 745, 6727], "route": "vote", "risk_types": ["Injuries"], "law_names": ["Personal Protective Equipment Regulation"], "seconds": 0.026}
+{"alert_id": 11800, "neighbour_ids": [11897, 9364, 6382, 8319, 8777], "route": "vote", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.028}
+{"alert_id": 8544, "neighbour_ids": [3479, 5724, 5967, 6549, 6669], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.028}
+{"alert_id": 651, "neighbour_ids": [654, 2794, 565, 653, 636], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.226}
+{"alert_id": 4185, "neighbour_ids": [4174, 4176, 4183, 4173, 4182], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.027}
+{"alert_id": 1765, "neighbour_ids": [1770, 1732, 1762, 1771, 3797], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.028}
+{"alert_id": 10013, "neighbour_ids": [6469, 7101, 8960, 9913, 9914], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 9708, "neighbour_ids": [4165, 4396, 7268, 7310, 7334], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.027}
+{"alert_id": 1333, "neighbour_ids": [1332, 1328, 8379, 1331, 795], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Tobacco Products Directive"], "seconds": 0.028}
+{"alert_id": 8146, "neighbour_ids": [8126, 8129, 5423, 10303, 1415], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.179}
+{"alert_id": 9657, "neighbour_ids": [26, 27, 68, 69, 70], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.007}
+{"alert_id": 11600, "neighbour_ids": [10359, 10360, 8559, 1909, 2012], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Two- or Three-Wheel Vehicles Approval Regulation"], "seconds": 0.006}
+{"alert_id": 1902, "neighbour_ids": [1997, 4165, 4396, 7268, 7310], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.025}
+{"alert_id": 5532, "neighbour_ids": [2758, 3188, 3780, 3835, 4722], "route": "vote", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.025}
+{"alert_id": 6841, "neighbour_ids": [5127, 5129, 5173, 6838, 6839], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 212, "neighbour_ids": [1609, 7563, 5467, 498, 9867], "route": "llm", "risk_types": ["Burns"], "law_names": ["Pyrotechnics Directive"], "seconds": 0.007}
+{"alert_id": 6385, "neighbour_ids": [11325, 4471, 5517, 1478, 1940], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.152}
+{"alert_id": 10002, "neighbour_ids": [2559, 2560, 2809, 8634, 11076], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.027}
+{"alert_id": 6604, "neighbour_ids": [8645, 10268, 6140, 11011, 3554], "route": "vote", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.027}
+{"alert_id": 6318, "neighbour_ids": [3691, 103, 6414, 6393, 6955], "route": "llm", "risk_types": ["Environment"], "law_names": ["RoHS Directive"], "seconds": 0.008}
+{"alert_id": 3615, "neighbour_ids": [9373, 9975, 1725, 5294, 11056], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.027}
+{"alert_id": 11445, "neighbour_ids": [11407, 11408, 11440, 11426, 11438], "route": "vote", "risk_types": ["Suffocation"], "law_names": ["General Product Safety (GPSD/GPSR)"], "seconds": 0.027}
+{"alert_id": 4855, "neighbour_ids": [4857, 4818, 8564, 11166, 7648], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.176}
+{"alert_id": 9552, "neighbour_ids": [26, 27, 68, 69, 70], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.007}
+{"alert_id": 9746, "neighbour_ids": [7308, 8451, 9745, 6699, 8935], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 10958, "neighbour_ids": [10651, 10231, 10647, 331, 2298], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.008}
+{"alert_id": 9748, "neighbour_ids": [4165, 4396, 7268, 7310, 7334], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.027}
+{"alert_id": 1155, "neighbour_ids": [1159, 1158, 1157, 1153, 8050], "route": "llm", "risk_types": ["Cuts"], "law_names": ["Machinery Directive"], "seconds": 0.007}
+{"alert_id": 9596, "neighbour_ids": [10950, 5973, 10925, 4854, 4935], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 1446, "neighbour_ids": [2299, 2439, 2438, 2561, 1312], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.218}
+{"alert_id": 11685, "neighbour_ids": [6103, 6920, 7291, 10901, 11650], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.029}
+{"alert_id": 6706, "neighbour_ids": [6704, 9087, 4262, 5166, 6112], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 9194, "neighbour_ids": [8391, 8818, 8891, 10030, 10455], "route": "vote", "risk_types": ["Injuries"], "law_names": ["Two- or Three-Wheel Vehicles Approval Regulation"], "seconds": 0.027}
+{"alert_id": 3217, "neighbour_ids": [4141, 3197, 3377, 8598, 9944], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.026}
+{"alert_id": 11670, "neighbour_ids": [11561, 11578, 11555, 7832, 9718], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.024}
+{"alert_id": 166, "neighbour_ids": [11853, 140, 6582, 10339, 7256], "route": "llm", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.006}
+{"alert_id": 7786, "neighbour_ids": [7621, 7878, 8322, 8944, 11659], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.138}
+{"alert_id": 2848, "neighbour_ids": [7598, 10693, 10694, 10999, 11627], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.024}
+{"alert_id": 1940, "neighbour_ids": [6471, 8333, 6789, 9671, 2895], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.004}
+{"alert_id": 414, "neighbour_ids": [2548, 8620, 1248, 2350, 530], "route": "llm", "risk_types": ["Fire"], "law_names": ["General Product Safety (GPSD/GPSR)"], "seconds": 0.004}
+{"alert_id": 3846, "neighbour_ids": [4144, 10067, 10200, 11467, 3850], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.022}
+{"alert_id": 6386, "neighbour_ids": [6384, 6377, 10435, 2079, 3499], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.005}
+{"alert_id": 10145, "neighbour_ids": [5778, 2657, 8045, 5804, 478], "route": "llm", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.004}
+{"alert_id": 5496, "neighbour_ids": [2773, 3093, 5154, 2394, 2164], "route": "llm", "risk_types": ["Chemical"], "law_names": ["Toy Safety Directive"], "seconds": 0.121}
+{"alert_id": 8110, "neighbour_ids": [8109, 9637, 3995, 3996, 7186], "route": "vote", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.031}
+{"alert_id": 5598, "neighbour_ids": [4637, 5259, 5260, 2449, 1797], "route": "llm", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.008}
+{"alert_id": 47, "neighbour_ids": [734, 5912, 8680, 7682, 9028], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Personal Protective Equipment Regulation"], "seconds": 0.007}
+{"alert_id": 8824, "neighbour_ids": [96, 37, 1818, 6538, 10973], "route": "llm", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.006}
+{"alert_id": 10409, "neighbour_ids": [5602, 6024, 10074, 5564, 9930], "route": "llm", "risk_types": ["Environment"], "law_names": ["RoHS Directive"], "seconds": 0.005}
+{"alert_id": 2691, "neighbour_ids": [4, 111, 171, 198, 313], "route": "vote", "risk_types": ["Injuries"], "law_names": ["Two- or Three-Wheel Vehicles Approval Regulation"], "seconds": 0.023}
+{"alert_id": 11815, "neighbour_ids": [232, 9807, 9810, 9850, 11494], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.006}
+{"alert_id": 7925, "neighbour_ids": [8708, 7917, 7982, 6430, 54], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Toy Safety Directive"], "seconds": 0.126}
+{"alert_id": 5921, "neighbour_ids": [5925, 5935, 6432, 5891, 7472], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Tobacco Products Directive"], "seconds": 0.028}
+{"alert_id": 2257, "neighbour_ids": [2122, 1102, 101, 4830, 8052], "route": "llm", "risk_types": ["Cuts"], "law_names": ["Machinery Directive"], "seconds": 0.006}
+{"alert_id": 1892, "neighbour_ids": [2012, 8559, 10359, 10360, 1909], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Two- or Three-Wheel Vehicles Approval Regulation"], "seconds": 0.004}
+{"alert_id": 3183, "neighbour_ids": [3201, 3226, 3227, 3233, 3192], "route": "llm", "risk_types": ["Environment"], "law_names": ["RoHS Directive"], "seconds": 0.004}
+{"alert_id": 10749, "neighbour_ids": [11434, 5421, 9164, 3864, 8715], "route": "llm", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.006}
+{"alert_id": 765, "neighbour_ids": [762, 723, 766, 721, 6416], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Tobacco Products Directive"], "seconds": 0.165}
+{"alert_id": 9621, "neighbour_ids": [4165, 4396, 7268, 7310, 7334], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.024}
+{"alert_id": 4112, "neighbour_ids": [312, 314, 317, 318, 320], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.006}
+{"alert_id": 7952, "neighbour_ids": [7454, 7812, 7813, 7814, 7953], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Tobacco Products Directive"], "seconds": 0.023}
+{"alert_id": 10244, "neighbour_ids": [6512, 235, 10833, 2800, 305], "route": "llm", "risk_types": ["Cuts"], "law_names": ["Machinery Directive"], "seconds": 0.004}
+{"alert_id": 11067, "neighbour_ids": [4179, 4180, 4187, 4193, 4199], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.022}
+{"alert_id": 9810, "neighbour_ids": [232, 9807, 9850, 11494, 11802], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.005}
+{"alert_id": 5123, "neighbour_ids": [10966, 5171, 5346, 4737, 4276], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.022}
+{"alert_id": 11739, "neighbour_ids": [6379, 6522, 11737, 6243, 8239], "route": "vote", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.141}
+{"alert_id": 6851, "neighbour_ids": [4273, 10705, 3736, 9938, 4292], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.037}
+{"alert_id": 838, "neighbour_ids": [1225, 3772, 8271, 3796, 3703], "route": "vote", "risk_types": ["Injuries"], "law_names": ["General Product Safety (GPSD/GPSR)"], "seconds": 0.023}
+{"alert_id": 10971, "neighbour_ids": [6895, 5136, 5137, 5139, 6843], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.022}
+{"alert_id": 321, "neighbour_ids": [4323, 11866, 11971, 2040, 5366], "route": "vote", "risk_types": ["Chemical"], "law_names": ["CLP Regulation"], "seconds": 0.023}
+{"alert_id": 4651, "neighbour_ids": [6125, 8817, 8303, 8934, 5809], "route": "llm", "risk_types": ["Environment"], "law_names": ["RoHS Directive"], "seconds": 0.005}
+{"alert_id": 7203, "neighbour_ids": [6216, 7504, 7508, 176, 516], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.004}
+{"alert_id": 1604, "neighbour_ids": [7624, 9541, 9722, 10707, 10708], "route": "llm", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.112}
+{"alert_id": 7026, "neighbour_ids": [7028, 7027, 7029, 9637, 8110], "route": "llm", "risk_types": ["Injuries"], "law_names": ["Motor Vehicles Approval Regulation"], "seconds": 0.006}
+{"alert_id": 8074, "neighbour_ids": [8566, 8178, 8108, 8048, 8315], "route": "vote", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.023}
+{"alert_id": 6667, "neighbour_ids": [9087, 11111, 11569, 7720, 7722], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.024}
+{"alert_id": 3492, "neighbour_ids": [1350, 7579, 180, 6573, 4770], "route": "llm", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.005}
+{"alert_id": 7771, "neighbour_ids": [9596, 10550, 10925, 4854, 4935], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.023}
+{"alert_id": 10746, "neighbour_ids": [6613, 1079, 6161, 9141, 11010], "route": "llm", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.006}
+{"alert_id": 4577, "neighbour_ids": [7852, 3834, 4575, 3479, 5724], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.133}
+{"alert_id": 4156, "neighbour_ids": [5349, 7803, 6923, 7379, 5365], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.023}
+{"alert_id": 3895, "neighbour_ids": [1123, 3697, 3948, 3495, 3497], "route": "vote", "risk_types": ["Microbiological"], "law_names": ["Low Voltage Directive"], "seconds": 0.023}
+{"alert_id": 9508, "neighbour_ids": [3479, 5724, 5967, 6549, 6669], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.022}
+{"alert_id": 3510, "neighbour_ids": [3507, 10757, 1355, 1356, 1357], "route": "llm", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.004}
+{"alert_id": 4897, "neighbour_ids": [6641, 5567, 9823, 6678, 8466], "route": "vote", "risk_types": ["Environment"], "law_names": ["RoHS Directive"], "seconds": 0.022}
+{"alert_id": 4657, "neighbour_ids": [4171, 8305, 8939, 10706, 11283], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.131}
+{"alert_id": 716, "neighbour_ids": [502, 8316, 2361, 206, 8428], "route": "llm", "risk_types": ["Electric shock"], "law_names": ["Low Voltage Directive"], "seconds": 0.005}
+{"alert_id": 7380, "neighbour_ids": [4410, 4411, 6073, 6485, 7168], "route": "vote", "risk_types": ["Chemical"], "law_names": ["Cosmetic Products Regulation"], "seconds": 0.023}
+{"alert_id": 639, "neighbour_ids": [644, 3129, 638, 3039, 641], "route": "vote", "risk_types": ["Chemical"], "law_names": ["REACH Regulation"], "seconds": 0.024}
+{"alert_id": 6967, "neighbour_ids": [5472, 1145, 5757, 5313, 128], "route": "llm", "risk_types": ["Environment"], "law_names": ["RoHS Directive"], "seconds": 0.006}
+{"alert_id": 781, "neighbour_ids": [866, 2447, 8267, 1658, 1252], "route": "llm", "risk_types": ["Strangulation"], "law_names": ["General Product Safety (GPSD/GPSR)"], "seconds": 0.005}
+{"alert_id": 3054, "neighbour_ids": [780, 11449, 3881, 10874, 7414], "route": "llm", "risk_types": ["Choking"], "law_names": ["Toy Safety Directive"], "seconds": 0.005}

@@ -1,0 +1,245 @@
+qwen2.5: 100 alerts, 0 already done, 100 to do
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 1625: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 2} skipped_dangers=['Damage to sight', 'Injuries']
+[1/100] 1625 route=llm ok=True 18.81s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 590: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Fire']
+[2/100] 590 route=llm ok=True 5.68s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 8636: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 3, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[3/100] 8636 route=llm ok=True 15.29s 
+alert 10898: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[4/100] 10898 route=vote ok=True 0.02s 
+alert 1873: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[5/100] 1873 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 11981: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Injuries']
+[6/100] 11981 route=llm ok=True 6.61s 
+alert 6946: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[7/100] 6946 route=vote ok=True 0.02s 
+alert 8547: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[8/100] 8547 route=vote ok=True 0.02s 
+alert 623: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[9/100] 623 route=vote ok=True 0.02s 
+alert 11800: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[10/100] 11800 route=vote ok=True 0.02s 
+alert 8544: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[11/100] 8544 route=vote ok=True 0.02s 
+alert 651: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[12/100] 651 route=vote ok=True 0.02s 
+alert 4185: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[13/100] 4185 route=vote ok=True 0.02s 
+alert 1765: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[14/100] 1765 route=vote ok=True 0.02s 
+alert 10013: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[15/100] 10013 route=vote ok=True 0.02s 
+alert 9708: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[16/100] 9708 route=vote ok=True 0.02s 
+alert 1333: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[17/100] 1333 route=vote ok=True 0.02s 
+alert 8146: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[18/100] 8146 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 9657: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[19/100] 9657 route=llm ok=True 9.98s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 11600: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[20/100] 11600 route=llm ok=True 10.97s 
+alert 1902: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[21/100] 1902 route=vote ok=True 0.02s 
+alert 5532: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[22/100] 5532 route=vote ok=True 0.02s 
+alert 6841: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[23/100] 6841 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 212: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 3} skipped_dangers=['Burns', 'Damage to hearing', 'Damage to sight']
+[24/100] 212 route=llm ok=True 11.17s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 6385: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[25/100] 6385 route=llm ok=True 11.17s 
+alert 10002: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[26/100] 10002 route=vote ok=True 0.02s 
+alert 6604: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[27/100] 6604 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 6318: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 1, 'retries': 0, 'skipped': 1} skipped_dangers=['Chemical']
+[28/100] 6318 route=llm ok=True 9.27s 
+alert 3615: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[29/100] 3615 route=vote ok=True 0.02s 
+alert 11445: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[30/100] 11445 route=vote ok=True 0.02s 
+alert 4855: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[31/100] 4855 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 9552: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[32/100] 9552 route=llm ok=True 10.02s 
+alert 9746: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[33/100] 9746 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10958: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Fire']
+[34/100] 10958 route=llm ok=True 6.84s 
+alert 9748: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[35/100] 9748 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 1155: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Injuries']
+[36/100] 1155 route=llm ok=True 7.56s 
+alert 9596: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[37/100] 9596 route=vote ok=True 0.02s 
+alert 1446: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[38/100] 1446 route=vote ok=True 0.02s 
+alert 11685: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[39/100] 11685 route=vote ok=True 0.02s 
+alert 6706: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[40/100] 6706 route=vote ok=True 0.02s 
+alert 9194: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[41/100] 9194 route=vote ok=True 0.02s 
+alert 3217: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[42/100] 3217 route=vote ok=True 0.02s 
+alert 11670: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[43/100] 11670 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 166: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Damage to hearing']
+[44/100] 166 route=llm ok=True 8.32s 
+alert 7786: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[45/100] 7786 route=vote ok=True 0.02s 
+alert 2848: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[46/100] 2848 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 1940: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[47/100] 1940 route=llm ok=True 11.08s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 414: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[48/100] 414 route=llm ok=True 10.76s 
+alert 3846: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[49/100] 3846 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 6386: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Fire']
+[50/100] 6386 route=llm ok=True 7.59s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10145: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 2} skipped_dangers=['Injuries', 'Strangulation']
+[51/100] 10145 route=llm ok=True 6.33s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 5496: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Choking']
+[52/100] 5496 route=llm ok=True 7.25s 
+alert 8110: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[53/100] 8110 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 5598: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 2} skipped_dangers=['Injuries', 'Strangulation']
+[54/100] 5598 route=llm ok=True 6.95s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 47: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 2} skipped_dangers=['Drowning', 'Suffocation']
+[55/100] 47 route=llm ok=True 6.49s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 8824: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 3} skipped_dangers=['Chemical', 'Damage to hearing', 'Suffocation']
+[56/100] 8824 route=llm ok=True 6.08s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10409: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Chemical']
+[57/100] 10409 route=llm ok=True 6.08s 
+alert 2691: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[58/100] 2691 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 11815: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 1, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[59/100] 11815 route=llm ok=True 9.45s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 7925: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[60/100] 7925 route=llm ok=True 12.14s 
+alert 5921: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[61/100] 5921 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 2257: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[62/100] 2257 route=llm ok=True 10.25s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 1892: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[63/100] 1892 route=llm ok=True 10.53s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 3183: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Chemical']
+[64/100] 3183 route=llm ok=True 6.29s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10749: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Environment']
+[65/100] 10749 route=llm ok=True 6.52s 
+alert 765: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[66/100] 765 route=vote ok=True 0.02s 
+alert 9621: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[67/100] 9621 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 4112: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Fire']
+[68/100] 4112 route=llm ok=True 5.78s 
+alert 7952: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[69/100] 7952 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10244: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Injuries']
+[70/100] 10244 route=llm ok=True 7.88s 
+alert 11067: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[71/100] 11067 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 9810: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 1, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[72/100] 9810 route=llm ok=True 8.52s 
+alert 5123: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[73/100] 5123 route=vote ok=True 0.02s 
+alert 11739: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[74/100] 11739 route=vote ok=True 0.02s 
+alert 6851: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[75/100] 6851 route=vote ok=True 0.02s 
+alert 838: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[76/100] 838 route=vote ok=True 0.02s 
+alert 10971: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[77/100] 10971 route=vote ok=True 0.02s 
+alert 321: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[78/100] 321 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 4651: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 2} skipped_dangers=['Burns', 'Chemical']
+[79/100] 4651 route=llm ok=True 6.11s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 7203: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Fire']
+[80/100] 7203 route=llm ok=True 6.5s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 1604: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Microbiological']
+[81/100] 1604 route=llm ok=True 6.71s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 7026: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 2, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[82/100] 7026 route=llm ok=True 9.94s 
+alert 8074: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[83/100] 8074 route=vote ok=True 0.02s 
+alert 6667: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[84/100] 6667 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 3492: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Health risk / other']
+[85/100] 3492 route=llm ok=True 7.56s 
+alert 7771: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[86/100] 7771 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10746: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 1, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[87/100] 10746 route=llm ok=True 8.13s 
+alert 4577: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[88/100] 4577 route=vote ok=True 0.02s 
+alert 4156: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[89/100] 4156 route=vote ok=True 0.02s 
+alert 3895: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[90/100] 3895 route=vote ok=True 0.02s 
+alert 9508: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[91/100] 9508 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 3510: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 1, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[92/100] 3510 route=llm ok=True 8.4s 
+alert 4897: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[93/100] 4897 route=vote ok=True 0.02s 
+alert 4657: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[94/100] 4657 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 716: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 2} skipped_dangers=['Burns', 'Fire']
+[95/100] 716 route=llm ok=True 8.79s 
+alert 7380: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[96/100] 7380 route=vote ok=True 0.02s 
+alert 639: decided_by=vote repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0}
+[97/100] 639 route=vote ok=True 0.02s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 6967: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 1, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[98/100] 6967 route=llm ok=True 13.13s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 781: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 2, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[99/100] 781 route=llm ok=True 12.36s 
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 3054: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 1} skipped_dangers=['Suffocation']
+[100/100] 3054 route=llm ok=True 6.6s 
+finished in 374s
+[?25l[?2026h[?25l[1G[K[?25h[?2026l[2K[1G[?25h

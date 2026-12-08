@@ -1,0 +1,294 @@
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 12094: FAILED after 2 attempts: Choking: neighbour_quote is not in the risk text of neighbour(s) [6435, 11380, 1665, 123]: 'Small parts (eyes) can easily detach.'. Copy ONE sentence from ONE neighbour's note, exactly.
+alert 3219: decided_by=vote repairs={'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 0, 'retries': 0, 'skipped': 0}
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 2013: decided_by=llm repairs={'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 2, 'retries': 1, 'skipped': 0} skipped_dangers=[]
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 12005: decided_by=llm repairs={'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 1, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 10107: decided_by=llm repairs={'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 1, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+
+=== 12094: Toys | Soft toy
+    Description: Set consisting of a toy dinosaur with glued-on eyes and a charging cable. Size of toy dinosaur: 32 cm.
+    Inspector's risk types (for you only): ['Choking']
+    neighbour 2728: ['Cuts']
+    neighbour 6435: ['Choking']
+    neighbour 11380: ['Choking']
+    neighbour 1665: ['Choking']
+    neighbour 123: ['Choking']
+    votes per risk type: {'Cuts': 1, 'Choking': 4}
+    repairs: {'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 0, 'retries': 1, 'skipped': 0}
+    FAILED: Choking: neighbour_quote is not in the risk text of neighbour(s) [6435, 11380, 1665, 123]: 'Small parts (eyes) can easily detach.'. Copy ONE sentence from ONE neighbour's note, exactly.
+
+=== 3219: Electrical appliances and equipment | Extension lead
+    Description: Black extension lead with 7 mains sockets and 2 USB sockets. Extension cable length 2 meters. Technical characteristics: maximum voltage 250 V, maximum current 10 A, voltage range 100-250 V, total maximum power 2500 W, IP20 protection, class I protection.
+    Inspector's risk types (for you only): ['Electric shock']
+    neighbour 7080: ['Electric shock']
+    neighbour 7198: ['Electric shock']
+    neighbour 11740: ['Electric shock']
+    neighbour 9487: ['Electric shock']
+    neighbour 8554: ['Electric shock']
+    votes per risk type: {'Electric shock': 5}
+    repairs: {'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 0, 'retries': 0, 'skipped': 0}
+{
+  "status": "ok",
+  "decided_by": "vote",
+  "dangers": [
+    {
+      "danger": "Electric shock",
+      "neighbour_ids": [
+        7080,
+        7198,
+        11740,
+        9487,
+        8554
+      ],
+      "neighbour_quote": "The insulation of the product is inadequate.",
+      "candidate_quote": "",
+      "match": "yes",
+      "match_reason": "All 5 past cases share this risk type.",
+      "why": "All 5 similar past cases were flagged for this.",
+      "what_to_check": "Compare the product with the 5 similar past cases.",
+      "laws": [
+        "Low Voltage Directive"
+      ],
+      "evidence_type": "pattern"
+    }
+  ],
+  "dropped": []
+}
+
+=== 2013: Toys | Rattle toy
+    Description: Toy in a shape of a bear's head with a handle made of wood. Weight 23 g, size: 12 cm x 8 cm x 2.5 cm [L x W x H]. Product sold online, in particular via Amazon, ASIN: B08JLK2WM9.
+    Inspector's risk types (for you only): ['Choking']
+    neighbour 1467: ['Choking']
+    neighbour 1466: ['Choking']
+    neighbour 30: ['Injuries']
+    neighbour 7414: ['Choking']
+    neighbour 2392: ['Choking']
+    votes per risk type: {'Choking': 4, 'Injuries': 1}
+    repairs: {'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 2, 'retries': 1, 'skipped': 0}
+{
+  "status": "ok",
+  "decided_by": "llm",
+  "dangers": [
+    {
+      "danger": "Choking",
+      "neighbour_ids": [
+        1467,
+        1466,
+        7414
+      ],
+      "neighbour_quote": "The handle of the rattle is too long and if a child puts it in the mouth it can block the airways and cause choking.",
+      "candidate_quote": "",
+      "match": "partly",
+      "match_reason": "The candidate has a wooden handle that could be too long for small children to safely hold.",
+      "why": "A long handle can be inserted into a child's mouth, blocking the airway and causing choking.",
+      "what_to_check": "pull test on the handle",
+      "laws": [
+        "Toy Safety Directive"
+      ],
+      "evidence_type": "pattern"
+    },
+    {
+      "danger": "Injuries",
+      "neighbour_ids": [
+        30
+      ],
+      "neighbour_quote": "Some parts of the product protrude. If a child puts the toy in the mouth and falls face down, the protruding parts could obstruct the airways, causing choking and injuries around the pharynx or trachea area.",
+      "candidate_quote": "",
+      "match": "partly",
+      "match_reason": "The candidate has a handle with a ribbed surface that could pose a risk of injury if a child were to fall on it.",
+      "why": "Protruding parts can obstruct airways and cause injuries when a child falls face down.",
+      "what_to_check": "check for protruding parts",
+      "laws": [
+        "Toy Safety Directive"
+      ],
+      "evidence_type": "pattern"
+    }
+  ],
+  "dropped": []
+}
+
+=== 12005: Lighting equipment | Projector
+    Description: Projector light in the form of moving galactic nebulae and a starry sky. The galactic nebulae are projected via a transparent crystalline hemisphere in the upper part of the projector. Product sold online, in particular via Kaufland.de
+    Inspector's risk types (for you only): ['Damage to sight']
+    neighbour 11882: ['Damage to sight']
+    neighbour 11859: ['Damage to sight']
+    neighbour 12072: ['Damage to sight']
+    neighbour 12008: ['Damage to sight']
+    neighbour 10736: ['Environment']
+    votes per risk type: {'Damage to sight': 4, 'Environment': 1}
+    repairs: {'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 1, 'retries': 0, 'skipped': 0}
+{
+  "status": "ok",
+  "decided_by": "llm",
+  "dangers": [
+    {
+      "danger": "Damage to sight",
+      "neighbour_ids": [
+        11882,
+        11859,
+        12072,
+        12008
+      ],
+      "neighbour_quote": "The laser beam is too powerful and the product lacks the necessary labelling. Therefore the product can cause damage to sight.",
+      "candidate_quote": "",
+      "match": "partly",
+      "match_reason": "The candidate projectors use a rotating LED light source that could produce a laser beam, similar to the past cases.",
+      "why": "A powerful laser beam from the projector can cause damage to sight if not properly labelled and compliant with safety standards.",
+      "what_to_check": "laser emission test",
+      "laws": [
+        "General Product Safety (GPSD/GPSR)",
+        "Low Voltage Directive"
+      ],
+      "evidence_type": "pattern"
+    }
+  ],
+  "dropped": [
+    {
+      "danger": "Environment",
+      "neighbour_ids": [
+        10736
+      ],
+      "neighbour_quote": "The solders in the product have an excessive concentration of lead (measured value up to 77% by weight). Lead poses a risk to the environment.",
+      "drop_reason": "The candidate description does not mention any solder or lead content."
+    }
+  ]
+}
+
+=== 10107: Machinery | Pin nailer
+    Description: Micro headless pin nailer in black and orange. Product sold online, in particular via Amazon.
+    Inspector's risk types (for you only): ['Injuries']
+    neighbour 10106: ['Injuries']
+    neighbour 505: ['Chemical']
+    neighbour 1722: ['Electric shock']
+    neighbour 235: ['Cuts']
+    neighbour 10833: ['Injuries']
+    votes per risk type: {'Injuries': 2, 'Chemical': 1, 'Electric shock': 1, 'Cuts': 1}
+    repairs: {'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 1, 'retries': 0, 'skipped': 0}
+{
+  "status": "ok",
+  "decided_by": "llm",
+  "dangers": [
+    {
+      "danger": "Injuries",
+      "neighbour_ids": [
+        10106,
+        10833
+      ],
+      "neighbour_quote": "The safety interlock can be easily removed by hand with no extra tools required. Without a safety guard around the trigger it could fire a projectile inadvertently, causing injuries.",
+      "candidate_quote": "",
+      "match": "partly",
+      "match_reason": "The pin nailer lacks a safety guard around the trigger.",
+      "why": "Without a safety guard, the pin nailer can accidentally fire a projectile, leading to potential injuries.",
+      "what_to_check": "safety interlock and trigger protection",
+      "laws": [
+        "Machinery Directive"
+      ],
+      "evidence_type": "pattern"
+    },
+    {
+      "danger": "Electric shock",
+      "neighbour_ids": [
+        1722
+      ],
+      "neighbour_quote": "The main switch may become detached if the product receives a mechanical impact, leaving live parts exposed, causing an electric shock.",
+      "candidate_quote": "",
+      "match": "partly",
+      "match_reason": "There is no mention of electrical components in the description, but the risk type Electric shock is possible given the nature of machinery.",
+      "why": "The pin nailer could potentially expose live parts if damaged, leading to a risk of electric shock.",
+      "what_to_check": "main switch and exposed live parts",
+      "laws": [
+        "Machinery Directive"
+      ],
+      "evidence_type": "pattern"
+    }
+  ],
+  "dropped": [
+    {
+      "danger": "Chemical",
+      "neighbour_ids": [
+        505
+      ],
+      "neighbour_quote": "The plastic material of the handle contains an excessive amount of bis(2-ethylhexyl) phthalate (DEHP) (measured values up to 47% by weight). This phthalate may harm the health of children, causing possible damage to their reproductive system.",
+      "drop_reason": "The description does not mention any plastic material or DEHP in the pin nailer."
+    },
+    {
+      "danger": "Cuts",
+      "neighbour_ids": [
+        235
+      ],
+      "neighbour_quote": "Discrepancies have been identified with a lever installed in the chainsaw, which may exert an influence on the triggering sensitivity of the automatic chain brake. This could lead to risk of injuries in the event of a kickback.",
+      "drop_reason": "The description does not mention any sharp edges or blades that could cause cuts."
+    }
+  ]
+}HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+alert 5713: decided_by=llm repairs={'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+
+
+=== 5713: Electrical appliances and equipment | LED lighting chain
+    Description: Star-shaped LED light string with battery case. Product sold online.
+    Inspector's risk types (for you only): ['Environment']
+    neighbour 11814: ['Chemical', 'Environment']
+    neighbour 3159: ['Chemical']
+    neighbour 10436: ['Electric shock', 'Fire']
+    neighbour 10437: ['Electric shock', 'Fire']
+    neighbour 10439: ['Electric shock', 'Fire']
+    votes per risk type: {'Chemical': 2, 'Environment': 1, 'Electric shock': 3, 'Fire': 3}
+    repairs: {'fake_quote_emptied': 0, 'merges': 0, 'yes_downgraded': 0, 'retries': 0, 'skipped': 0}
+{
+  "status": "ok",
+  "decided_by": "llm",
+  "dangers": [
+    {
+      "danger": "Chemical",
+      "neighbour_ids": [
+        11814,
+        3159
+      ],
+      "neighbour_quote": "The plastic material of the product has an excessive concentration of diisobutyl phthalate (DIBP) (measured values up to 2% by weight).",
+      "candidate_quote": "",
+      "match": "partly",
+      "match_reason": "The description mentions a battery case, but does not specify any chemical content.",
+      "why": "Similar past cases indicate the presence of harmful substances in plastic material.",
+      "what_to_check": "ingredient list or lab test for phthalates",
+      "laws": [
+        "RoHS Directive"
+      ],
+      "evidence_type": "pattern"
+    }
+  ],
+  "dropped": [
+    {
+      "danger": "Environment",
+      "neighbour_ids": [
+        11814
+      ],
+      "neighbour_quote": "Lead poses a risk to the environment.",
+      "drop_reason": "The description does not mention any environmental risks beyond chemical content."
+    },
+    {
+      "danger": "Electric shock",
+      "neighbour_ids": [
+        10436,
+        10437,
+        10439
+      ],
+      "neighbour_quote": "A user may touch them and receive an electric shock.",
+      "drop_reason": "The description does not mention any live parts or electrical components that could cause a shock."
+    },
+    {
+      "danger": "Fire",
+      "neighbour_ids": [
+        10436,
+        10437,
+        10439
+      ],
+      "neighbour_quote": "the product can overheat and cause a fire.",
+      "drop_reason": "The description does not mention any issues with overheating or electrical components that could lead to a fire."
+    }
+  ]
+}

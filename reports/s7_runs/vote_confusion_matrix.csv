@@ -1,0 +1,18 @@
+true_risk_type,Chemical,Injuries,Choking,Electric shock,Environment,Fire,Burns,Strangulation,Damage to sight,Suffocation,Drowning,Cuts,Microbiological,Damage to hearing,Health risk / other,Entrapment
+Chemical,736,13,9,2,6,2,4,1,1,0,0,0,0,0,0,0
+Injuries,6,202,0,1,4,3,2,1,0,0,0,2,0,1,0,2
+Choking,19,12,147,0,11,0,1,0,1,1,1,1,1,1,0,0
+Electric shock,1,5,0,136,11,5,3,0,0,0,0,2,0,0,0,0
+Fire,5,50,0,23,15,13,4,0,0,0,0,0,0,0,0,0
+Environment,6,12,4,8,69,1,0,0,0,0,0,0,3,0,0,0
+Strangulation,0,4,4,0,0,0,0,14,0,0,0,0,0,0,0,0
+Burns,3,1,2,3,3,0,5,0,0,0,0,0,0,1,0,0
+Suffocation,2,2,3,0,0,0,0,0,0,8,0,0,0,0,0,0
+Cuts,0,8,0,0,1,1,3,0,0,0,0,1,0,0,0,0
+Microbiological,11,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Health risk / other,6,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0
+Damage to sight,0,0,0,0,1,0,0,0,7,0,0,0,0,1,0,0
+Drowning,2,1,0,0,0,0,0,0,0,0,6,0,0,0,0,0
+Entrapment,2,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Asphyxiation,3,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+Damage to hearing,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0

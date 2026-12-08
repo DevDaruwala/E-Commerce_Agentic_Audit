@@ -1,0 +1,24 @@
+gemini: 100 alerts, 5 already done, 37 to do
+Gemini model: gemini-3.5-flash-lite
+/home/dev/anaconda3/envs/AI/lib/python3.11/site-packages/langchain_google_genai/chat_models.py:4159: UserWarning: Model 'gemini-3.5-flash-lite' uses fixed sampling defaults; the sampling parameter(s) temperature will be ignored.
+  request = self._build_request_config(
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+alert 11600: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[1/37] 11600 route=llm ok=True 6.34s 
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+alert 212: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[2/37] 212 route=llm ok=True 19.94s 
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+alert 6385: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[3/37] 6385 route=llm ok=True 7.91s 
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+alert 6318: decided_by=llm repairs={'clue_ignored': 0, 'merges': 0, 'yes_downgraded': 0, 'drop_undone': 0, 'retries': 0, 'skipped': 0} skipped_dangers=[]
+[4/37] 6318 route=llm ok=True 2.02s 
+AFC is enabled with max remote calls: 10.
+HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 429 Too Many Requests"
+STOP: daily quota used up. Error calling model 'gemini-3.5-flash-lite' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To mon
+finished in 38s

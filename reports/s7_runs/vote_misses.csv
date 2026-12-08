@@ -1,0 +1,311 @@
+index,category,product,true,vote,true_in_neighbours,neighbour_labels
+12098,Toys,Fancy-dress costume,Chemical,Burns,Chemical,Burns | Chemical | Burns | Strangulation | Injuries
+12101,Toys,Toy harmonica,Damage to hearing,Choking,Damage to hearing,"Choking | Choking | Choking,Damage to hearing | Choking | Choking,Damage to hearing"
+12103,Cosmetics,Hand serum,Microbiological,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12110,Toys,Fancy dress costume,Chemical,Burns,Chemical,"Burns,Choking,Fire | Chemical | Fire | Burns | Chemical"
+12114,Toys,Battery-operated toy rabbit,Choking,Environment,Choking,"Environment | Environment | Environment | Environment | Choking,Strangulation,Suffocation"
+12122,Furniture,Garden furniture and pots,Chemical,Fire,Chemical,"Burns,Fire | Injuries | Injuries | Fire | Chemical"
+12137,Electrical appliances and equipment,Heating belt,Environment,Electric shock,Environment,"Burns | Burns,Electric shock,Fire | Electric shock | Electric shock | Environment"
+12142,Electrical appliances and equipment,Fan heater,Electric shock,Fire,Electric shock,"Fire | Burns,Fire | Electric shock | Asphyxiation,Fire | Electric shock"
+12143,"Clothing, textiles and fashion items",Babies' clothing set,Choking,Injuries,Choking,"Choking | Injuries | Injuries,Strangulation | Injuries,Strangulation | Injuries,Strangulation"
+12150,Toys,Toy revolver,Damage to hearing,Choking,Damage to hearing,"Damage to hearing | Choking | Suffocation | Injuries | Choking,Cuts,Damage to sight"
+12155,Motor vehicles,Car roof box,Injuries,Environment,Injuries,Injuries | Injuries | Environment | Environment | Environment
+12173,Toys,Toy bubble gun,Burns;Chemical;Choking,Environment,,Environment | Environment | Environment | Environment | Environment
+12178,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12179,Electrical appliances and equipment,Electric fan,Electric shock,Environment,Electric shock,"Cuts,Electric shock,Injuries | Burns | Environment | Chemical,Choking | Environment"
+12180,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12185,Toys,Plastic toy,Choking,Chemical,Choking,Chemical | Environment | Chemical | Choking | Choking
+12194,Toys,Battery powered toy,Choking,Environment,,Environment | Environment | Environment | Environment | Environment
+12198,Toys,Board game,Choking,Environment,Choking,"Environment | Choking | Chemical,Environment | Burns | Suffocation"
+12231,Toys,Toy revolver,Damage to hearing,Choking,,"Choking,Cuts,Damage to sight | Choking | Environment | Suffocation | Injuries"
+12265,Motor vehicles,Passenger van / Light commercial vehicle,Fire,Injuries,Fire,"Injuries | Injuries | Injuries | Fire,Injuries | Fire,Injuries"
+12276,Electrical appliances and equipment,Welding machine,Electric shock,Burns,Electric shock,"Burns | Electric shock,Fire | Burns,Fire | Chemical,Environment | Burns"
+12279,Toys,Toy rings,Chemical,Choking,Chemical,"Choking,Suffocation | Chemical | Chemical | Cuts,Injuries | Choking"
+12288,Toys,Plastic ball,Choking,Chemical,,Chemical | Environment | Chemical | Chemical | Chemical
+12293,Toys,Playmat,Suffocation,Choking,,Choking | Choking | Choking | Choking | Choking
+12315,Hobby/sports equipment,Floating board,Injuries,Chemical,Injuries,Drowning | Chemical | Choking | Chemical | Injuries
+12329,Electrical appliances and equipment,Air pump,Fire,Environment,Fire,"Burns,Fire | Chemical,Environment | Environment | Environment | Environment"
+12330,Electrical appliances and equipment,Food dehydrator,Fire,Electric shock,Fire,"Burns,Electric shock,Fire | Electric shock | Chemical | Electric shock | Burns,Electric shock,Fire"
+12331,Toys,Water balloons,Injuries,Chemical,Injuries,"Choking,Injuries | Choking,Injuries | Chemical | Chemical | Chemical"
+12342,Toys,Bath toy,Choking,Chemical,Choking,Choking | Chemical | Chemical | Chemical | Choking
+12347,Toys,Toy car,Choking,Environment,Choking,Environment | Environment | Environment | Environment | Choking
+12365,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12366,Motor vehicles,Passenger van / Light commercial vehicle,Injuries,Fire,Injuries,Fire | Fire | Injuries | Fire | Injuries
+12379,Electrical appliances and equipment,Electric brazier,Burns,Electric shock,,Electric shock | Fire | Electric shock | Electric shock | Fire
+12400,Motor vehicles,Motorcycle part / Brake shoe,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12401,Motor vehicles,Motorcycle part / Brake shoe,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12403,Cosmetics,Sun cream,Burns,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12406,Protective equipment,Lifejacket,Drowning,Injuries,Drowning,Drowning | Injuries | Drowning | Injuries | Injuries
+12421,Toys,Remote-controlled toy car,Chemical,Environment,Chemical,"Environment | Environment | Chemical,Environment | Suffocation | Burns,Fire"
+12431,Motor vehicles,Motorcycle brake pads,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12432,Motor vehicles,Motorcycle brake shoe,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12434,Toys,Playmat,Entrapment,Choking,,Choking | Choking | Choking | Choking | Choking
+12435,Electrical appliances and equipment,Door alarm light,Chemical;Choking;Injuries,Environment,,Environment | Environment | Environment | Environment | Environment
+12450,Electrical appliances and equipment,Wall socket,Fire,Electric shock,Fire,"Electric shock,Fire | Electric shock | Electric shock | Electric shock | Electric shock"
+12464,Motor vehicles,Motorcycle brake pads,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12465,Motor vehicles,Motorcycle brake pads,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12467,Toys,Stress ball toy,Choking,Chemical,Choking,Choking | Chemical | Choking | Chemical | Chemical
+12477,Electrical appliances and equipment,Electric toothbrush charger,Fire,Environment,Fire,Fire | Environment | Electric shock | Electric shock | Environment
+12486,Toys,Toy bear,Choking,Suffocation,Choking,Suffocation | Choking | Suffocation | Choking | Environment
+12517,Motor vehicles,Camper van,Burns,Injuries,,Injuries | Injuries | Fire | Injuries | Injuries
+12518,Toys,Climbing frame,Choking;Entrapment,Injuries,Entrapment,"Injuries | Strangulation | Entrapment,Injuries,Strangulation | Strangulation | Entrapment,Injuries"
+12519,Chemical products,Glue,Fire,Chemical,,"Chemical | Chemical | Chemical | Chemical | Chemical,Health risk / other"
+12520,Motor vehicles,Electric bicycle,Electric shock;Fire,Injuries,Fire,Injuries | Fire | Fire | Injuries | Injuries
+12521,Kitchen/cooking accessories,Milk mixer,Fire,Environment,Fire,"Environment | Environment | Environment | Environment | Burns,Electric shock,Fire"
+12540,Electrical appliances and equipment,Charger,Burns;Fire,Electric shock,,Environment | Electric shock | Electric shock | Electric shock | Electric shock
+12541,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12557,Toys,Fancy-dress hairband,Chemical;Choking,Burns,Chemical;Choking,"Chemical,Choking | Burns,Choking,Fire | Fire | Burns | Burns"
+12558,Toys,Fancy-dress costume,Chemical,Burns,Chemical,"Burns,Choking,Strangulation | Chemical | Burns | Burns,Fire | Burns"
+12570,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12578,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12585,Electrical appliances and equipment,Travel charger,Electric shock,Fire,Electric shock,"Electric shock,Fire | Environment | Fire | Electric shock,Fire | Burns,Fire"
+12589,Electrical appliances and equipment,USB-C power adaptor,Electric shock;Fire,Environment,Electric shock,Environment | Environment | Electric shock | Environment | Electric shock
+12590,Motor vehicles,Motorcycle brake pads,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12593,Toys,Plastic toy,Chemical,Choking,Chemical,"Choking,Injuries | Choking | Choking | Choking | Chemical"
+12594,Toys,Plastic toy,Choking,Damage to hearing,Choking,"Choking,Cuts | Damage to hearing | Damage to hearing | Chemical | Chemical"
+12601,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12602,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12603,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12604,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12606,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12607,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12608,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12609,Machinery,Power generator,Electric shock,Injuries,Electric shock,"Injuries | Chemical | Injuries | Electric shock,Fire,Injuries | Burns"
+12618,Electrical appliances and equipment,Rotating display stand,Electric shock,Environment,Electric shock,"Electric shock,Fire | Environment | Environment | Environment | Environment"
+12620,Toys,Toy rings,Chemical,Injuries,Chemical,"Choking | Injuries | Cuts,Injuries | Injuries | Chemical,Environment"
+12622,Electrical appliances and equipment,Adaptor,Electric shock,Environment,,Fire | Environment | Environment | Environment | Environment
+12623,Electrical appliances and equipment,Adaptor,Electric shock,Environment,Electric shock,Environment | Electric shock | Environment | Electric shock | Environment
+12628,Furniture,Folding chair,Entrapment,Injuries,Entrapment,"Entrapment,Injuries | Entrapment,Injuries | Entrapment,Injuries | Injuries | Injuries"
+12630,Electrical appliances and equipment,Electric heater,Electric shock;Fire,Environment,Electric shock;Fire,"Chemical,Environment | Electric shock | Electric shock,Fire | Burns,Fire | Environment"
+12635,Chemical products,Antiseptic,Microbiological,Chemical,Microbiological,Chemical | Chemical | Chemical | Chemical | Microbiological
+12647,Toys,Musical toy,Suffocation,Choking,,Choking | Choking | Choking | Choking | Choking
+12656,Electrical appliances and equipment,Adaptor,Electric shock,Environment,,Fire | Environment | Environment | Environment | Environment
+12661,Cosmetics,Face cream,Microbiological,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12663,Protective equipment,Protective gloves,Injuries,Chemical,Injuries,Chemical | Cuts | Injuries | Chemical | Cuts
+12691,Motor vehicles,Passenger van / Light commercial vehicle,Fire,Injuries,Fire,Injuries | Fire | Injuries | Injuries | Injuries
+12697,Electrical appliances and equipment,Extension lead,Fire,Electric shock,,Electric shock | Electric shock | Electric shock | Electric shock | Electric shock
+12698,Electrical appliances and equipment,Extension lead,Fire,Electric shock,,Electric shock | Electric shock | Electric shock | Electric shock | Electric shock
+12701,Cosmetics,Make-up remover,Microbiological,Chemical,Microbiological,Chemical | Chemical | Chemical | Chemical | Microbiological
+12715,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12726,Toys,Rotating toy,Choking,Environment,Choking,"Environment | Chemical,Choking | Chemical | Environment | Choking"
+12729,"Clothing, textiles and fashion items",T-shirts and sweatshirts,Chemical,Injuries,,"Strangulation | Injuries,Strangulation | Injuries | Injuries,Strangulation | Injuries"
+12730,Toys,Plush toy,Choking,Environment,Choking,Environment | Environment | Choking | Choking | Environment
+12738,Stationery,Notebook with pen,Choking,Chemical,Choking,"Chemical | Chemical | Chemical | Chemical | Chemical,Choking"
+12755,Motor vehicles,Passenger van / Light commercial vehicle,Injuries,Environment,Injuries,"Environment | Injuries | Fire | Environment | Environment,Fire"
+12779,Toys,Plastic toy,Choking,Chemical,Choking,"Chemical | Chemical | Choking,Damage to hearing | Chemical | Chemical"
+12785,Toys,Plastic toy,Choking,Chemical,Choking,Chemical | Chemical | Choking | Chemical | Chemical
+12788,Chemical products,Air freshener,Fire,Chemical,,Chemical | Burns | Chemical | Chemical | Chemical
+12790,Electrical appliances and equipment,Mirror with LED lights,Environment,Electric shock,Environment,"Chemical,Environment | Electric shock | Electric shock,Fire | Environment | Electric shock"
+12791,Electrical appliances and equipment,Mirror with LED lights,Environment,Electric shock,Environment,"Chemical,Environment | Electric shock | Electric shock | Environment | Electric shock,Fire"
+12792,Motor vehicles,Moped brake pads,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12793,Motor vehicles,Moped brake pads,Chemical,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12795,"Clothing, textiles and fashion items",Children's jacket,Strangulation,Injuries,Strangulation,"Injuries,Strangulation | Injuries,Strangulation | Entrapment,Injuries,Strangulation | Injuries,Strangulation | Injuries"
+12798,Motor vehicles,Passenger car,Environment,Injuries,,Fire | Injuries | Injuries | Injuries | Injuries
+12799,Motor vehicles,Electric motorcycle,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12800,Motor vehicles,Electric motorcycle,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12802,Motor vehicles,Electric motorcycle,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12803,Motor vehicles,Children's electric motorcycle,Electric shock;Fire,Injuries,Fire,Injuries | Injuries | Injuries | Injuries | Fire
+12816,Machinery,Meat mincer,Injuries,Cuts,Injuries,"Injuries | Cuts | Electric shock | Cuts | Cuts,Injuries"
+12818,Motor vehicles,Passenger car / Passenger van,Fire,Environment,,Environment | Environment | Environment | Injuries | Injuries
+12820,Cosmetics,Shower gel,Microbiological,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12828,Lighting equipment,Camping lantern,Environment,Electric shock,Environment,Electric shock | Electric shock | Environment | Electric shock | Environment
+12831,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+12838,Cosmetics,Face paint set,Microbiological,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12840,Toys,Soft toy,Environment,Choking,Environment,"Choking,Suffocation | Environment | Choking,Strangulation,Suffocation | Choking,Damage to sight,Injuries | Choking"
+12850,Motor vehicles,Passenger car/light commercial vehicle,Environment,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12851,Motor vehicles,Passenger car,Environment,Injuries,,Fire | Injuries | Injuries | Injuries | Injuries
+12853,Motor vehicles,Passenger car,Environment,Injuries,,Fire | Injuries | Injuries | Injuries | Injuries
+12861,Childcare articles and children's equipment,Cradle,Entrapment;Suffocation,Injuries,Suffocation,Injuries | Injuries | Suffocation | Injuries | Injuries
+12866,Electrical appliances and equipment,Electric nail file,Fire,Environment,,"Chemical,Environment | Chemical,Environment | Chemical,Environment | Chemical,Environment | Environment"
+12869,Electrical appliances and equipment,Battery storage,Fire,Chemical,Fire,"Burns | Fire | Chemical,Choking | Chemical,Choking | Electric shock"
+12879,Kitchen/cooking accessories,Mixing-bowl lid,Cuts,Burns,,"Burns | Environment | Electric shock | Environment | Burns,Electric shock"
+12885,Kitchen/cooking accessories,Mixing-bowl lid,Cuts,Burns,,"Burns | Environment | Environment | Electric shock | Burns,Electric shock"
+12886,Electrical appliances and equipment,LED lamp,Chemical;Environment,Fire,Environment,Fire | Fire | Environment | Electric shock | Environment
+12890,Electrical appliances and equipment,Fan,Fire,Burns,Fire,"Burns,Electric shock,Other | Chemical,Choking | Fire | Burns | Cuts,Electric shock,Injuries"
+12892,Stationery,Eraser,Choking,Chemical,Choking,"Chemical,Environment | Choking | Chemical | Chemical | Chemical"
+12893,Toys,Plastic interactive toy,Choking,Environment,Choking,"Entrapment,Injuries | Environment | Choking | Environment | Choking"
+12895,Cosmetics,Tooth powder,Microbiological,Chemical,Microbiological,Microbiological | Microbiological | Chemical | Chemical | Chemical
+12897,Motor vehicles,Passenger car/light commercial vehicle,Environment,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12899,Kitchen/cooking accessories,Mixing-bowl lid,Cuts,Burns,,"Burns | Environment | Environment | Burns,Electric shock,Fire | Electric shock"
+12901,Childcare articles and children's equipment,Cradle,Asphyxiation;Entrapment;Suffocation,Injuries,Suffocation,"Injuries | Suffocation | Injuries,Suffocation | Injuries | Injuries,Strangulation"
+12905,Electrical appliances and equipment,Air humidifier,Environment,Microbiological,Environment,"Chemical,Environment | Microbiological | Microbiological | Environment | Microbiological"
+12910,Electrical appliances and equipment,Solar power bank,Fire,Environment,Fire,"Chemical,Environment | Burns,Fire | Environment | Environment | Environment"
+12921,Toys,Toy chef’s hat,Burns,Choking,,Strangulation | Choking | Choking | Environment | Choking
+12951,Electrical appliances and equipment,Induction cooker,Fire,Electric shock,Fire,"Electric shock | Electric shock | Asphyxiation | Burns,Electric shock,Fire | Burns,Electric shock"
+12960,Toys,Children's mask,Injuries,Burns,,Burns | Burns | Burns | Burns | Chemical
+12962,Machinery,Wood trimmer,Fire,Burns,Fire,"Burns,Fire | Burns,Fire | Electric shock | Cuts,Injuries | Cuts,Injuries"
+12963,Electrical appliances and equipment,Tumble dryer,Fire,Electric shock,Fire,"Burns,Electric shock,Fire | Electric shock | Burns,Electric shock,Fire | Electric shock,Fire | Electric shock"
+12964,Cosmetics,Facial cleansing wipes,Microbiological,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12967,Toys,Sensory toy set,Strangulation,Choking,Strangulation,"Choking | Choking | Choking | Chemical | Strangulation,Suffocation"
+12973,Childcare articles and children's equipment,Baby walker,Choking,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+12977,Motor vehicles,Lorry,Fire,Injuries,Fire,"Injuries | Injuries | Injuries | Environment,Injuries | Fire"
+12978,Furniture,Mirror with LED lights,Electric shock,Cuts,Electric shock,"Cuts,Injuries | Cuts | Electric shock | Chemical,Environment | Injuries"
+12986,Other - Hygiene articles,Sponges for intimate care,Health risk / other,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+12988,Protective equipment,Inflatable armbands,Drowning;Entrapment,Chemical,,"Chemical | Chemical | Injuries | Chemical | Burns,Fire,Injuries"
+12989,Toys,Radio-controlled toy car,Cuts,Environment,,"Chemical,Environment | Environment | Environment | Chemical,Environment | Chemical"
+12990,Electrical appliances and equipment,Power adaptor,Electric shock,Environment,Electric shock,Chemical | Environment | Fire | Environment | Electric shock
+12991,Toys,Felt-tip pens,Choking,Chemical,Choking,Chemical | Choking | Injuries | Chemical | Choking
+12998,Cosmetics,Sunscreen,Microbiological,Chemical,Microbiological,"Chemical,Microbiological | Chemical | Chemical | Chemical | Chemical"
+12999,Toys,Soft toy,Strangulation,Choking,,Choking | Choking | Choking | Choking | Choking
+13009,Childcare articles and children's equipment,Children’s sandals,Choking,Chemical,Choking,"Chemical | Chemical,Environment | Choking | Choking | Chemical"
+13010,Electrical appliances and equipment,Sewing machine,Electric shock,Environment,Electric shock,Electric shock | Environment | Burns | Chemical | Environment
+13013,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13014,Pyrotechnic articles,Fireworks,Burns;Damage to sight;Injuries,Damage to hearing,Burns;Damage to sight,"Damage to hearing | Burns,Damage to hearing | Burns,Damage to sight,Fire | Damage to hearing | Burns,Damage to sight"
+13015,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13016,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13018,Protective equipment,Protective gloves,Injuries,Chemical,Injuries,Chemical | Cuts | Injuries | Chemical | Cuts
+13025,Motor vehicles,Passenger van / Light commercial vehicle,Injuries,Fire,Injuries,"Injuries | Fire | Environment | Environment,Fire | Fire"
+13029,Electrical appliances and equipment,Fan heater,Electric shock,Fire,Electric shock,"Fire | Electric shock | Burns,Fire | Asphyxiation,Fire | Electric shock"
+13035,Toys,Activity toy,Strangulation,Choking,Strangulation,"Choking | Strangulation | Choking | Choking,Suffocation | Suffocation"
+13043,Toys,Balloon pumper,Injuries,Chemical,,Chemical | Chemical | Chemical | Cuts | Chemical
+13048,Electrical appliances and equipment,Battery charger,Electric shock,Environment,Electric shock,"Environment | Electric shock | Chemical,Environment | Electric shock | Environment"
+13062,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13067,Hobby/sports equipment,Kettlebell,Health risk / other,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+13072,Furniture,Furniture set,Injuries,Entrapment,Injuries,"Injuries | Entrapment,Strangulation | Asphyxiation,Burns,Fire | Entrapment | Entrapment,Injuries"
+13075,Electrical appliances and equipment,Meat grinder,Injuries,Electric shock,,"Cuts | Electric shock | Electric shock,Fire | Environment | Burns,Electric shock,Fire"
+13076,Electrical appliances and equipment,Power adaptor,Fire,Environment,Fire,"Fire | Chemical | Environment | Burns,Electric shock | Environment"
+13079,Toys,Plastic toy figure,Choking,Chemical,Choking,Chemical | Choking | Environment | Suffocation | Chemical
+13082,Motor vehicles,Passenger van / Light commercial vehicle,Fire,Injuries,Fire,"Injuries | Injuries | Injuries | Fire,Injuries | Fire,Injuries"
+13092,Electrical appliances and equipment,Inverter welder,Electric shock,Burns,Electric shock,"Burns | Electric shock,Fire | Electric shock | Burns | Burns,Fire"
+13101,Chemical products,Dog shampoo,Microbiological,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+13117,"Clothing, textiles and fashion items",Rain poncho,Environment,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+13120,Machinery,Electric quad charger,Fire,Electric shock,Fire,"Electric shock | Electric shock | Fire | Electric shock,Injuries | Fire"
+13126,Decorative articles,Wallpaper,Chemical,Choking,,Choking | Choking | Environment | Choking | Strangulation
+13129,Cosmetics,Skin lotion,Microbiological,Chemical,Microbiological,Chemical | Chemical | Chemical | Microbiological | Chemical
+13163,Electrical appliances and equipment,Heating insole,Burns,Environment,,"Environment | Environment | Chemical,Environment | Chemical,Environment | Environment"
+13168,Lighting equipment,LED light,Environment,Electric shock,Environment,Environment | Electric shock | Environment | Electric shock | Electric shock
+13176,Machinery,Lawn trimmer,Electric shock;Injuries,Fire,Electric shock,"Electric shock | Fire | Burns,Fire | Electric shock,Fire | Burns,Fire"
+13180,Other - Package,Plastic rain poncho,Environment,Chemical,Environment,"Chemical | Chemical | Chemical | Chemical | Chemical,Environment"
+13183,Childcare articles and children's equipment,Lunch box,Chemical,Injuries,,"Choking,Injuries,Strangulation | Choking | Injuries | Injuries | Injuries"
+13186,Furniture,Furniture set,Injuries,Entrapment,Injuries,"Injuries | Entrapment,Strangulation | Entrapment,Strangulation | Injuries | Entrapment"
+13188,Hobby/sports equipment,Electric golf scooter,Fire,Chemical,,"Electric shock | Chemical,Environment | Injuries | Injuries | Chemical,Environment"
+13189,Electrical appliances and equipment,Battery charger,Fire,Environment,Fire,Environment | Fire | Environment | Environment | Environment
+13200,Toys,Medical kit toy,Chemical,Injuries,,"Injuries | Injuries | Injuries | Strangulation | Choking,Injuries"
+13202,Toys,Headband,Environment,Choking,Environment,"Environment | Choking,Injuries | Chemical | Chemical | Choking"
+13203,Toys,Inflatable toy,Asphyxiation,Chemical,,"Chemical | Chemical,Environment | Chemical | Chemical | Chemical"
+13204,Toys,Water balloons,Injuries,Chemical,Injuries,"Choking,Injuries | Choking,Injuries | Chemical | Chemical | Chemical"
+13206,Machinery,Car pressure washer,Electric shock,Fire,Electric shock,"Fire | Fire | Electric shock,Fire | Fire | Environment"
+13209,Electrical appliances and equipment,Electrical hot plate,Fire,Electric shock,Fire,"Burns,Fire | Electric shock | Burns,Electric shock,Fire | Electric shock | Electric shock"
+13225,Toys,Toy unicorn,Choking,Chemical,Choking,"Choking | Chemical,Choking | Chemical | Burns,Fire | Chemical"
+13234,Toys,Toy swing,Choking;Strangulation,Injuries,Strangulation,"Strangulation,Suffocation | Injuries | Injuries | Injuries | Injuries"
+13239,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13240,Kitchen/cooking accessories,Deep fryer,Burns;Fire,Electric shock,Burns;Fire,"Electric shock | Fire | Burns,Electric shock | Fire | Electric shock,Fire"
+13241,Machinery,Chainsaw,Electric shock;Fire,Injuries,Electric shock;Fire,"Injuries | Electric shock,Fire | Cuts | Electric shock,Fire | Injuries"
+13254,Motor vehicles,Passenger car,Environment,Injuries,,Fire | Injuries | Injuries | Injuries | Injuries
+13259,Motor vehicles,Passenger car,Environment,Injuries,Environment,Injuries | Injuries | Environment | Fire | Fire
+13272,Electrical appliances and equipment,Air humidifier,Environment,Microbiological,Environment,Environment | Microbiological | Microbiological | Environment | Microbiological
+13273,Electrical appliances and equipment,Air humidifier,Environment,Microbiological,Environment,Environment | Microbiological | Microbiological | Microbiological | Microbiological
+13275,Toys,Inflatable toy,Asphyxiation,Chemical,,"Chemical | Chemical | Chemical | Chemical,Environment | Chemical"
+13290,Toys,Plastic toy,Choking,Chemical,Choking,"Chemical | Choking,Damage to hearing | Chemical | Chemical | Chemical"
+13306,Machinery,Attachment for brush cutter,Cuts,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+13331,Decorative articles,Decorative pumpkins,Choking,Cuts,Choking,"Choking | Chemical | Fire | Burns,Cuts | Cuts,Injuries"
+13332,Machinery,Attachment for brush cutter,Cuts,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+13333,Electrical appliances and equipment,Grinding machine,Fire,Electric shock,,Environment | Burns | Electric shock | Electric shock | Electric shock
+13335,Electrical appliances and equipment,Battery charger,Chemical,Electric shock,,"Burns | Electric shock | Electric shock | Electric shock,Fire | Electric shock"
+13336,Toys,Toy horse,Chemical,Choking,Chemical,Environment | Choking | Chemical | Choking | Chemical
+13337,Electrical appliances and equipment,Soldering iron,Fire,Electric shock,Fire,"Electric shock | Electric shock | Electric shock,Fire | Electric shock | Fire"
+13339,Toys,Toy swing with horn,Strangulation,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+13340,Electrical appliances and equipment,Vacuum sealing machine,Fire,Chemical,Fire,"Electric shock,Fire | Electric shock | Chemical,Environment | Chemical,Environment | Chemical,Environment"
+13344,Toys,Soft toy,Chemical,Choking,,"Choking | Choking | Choking | Choking,Strangulation,Suffocation | Choking"
+13347,Protective equipment,Inflatable armbands,Drowning;Entrapment,Chemical,Drowning,Chemical | Chemical | Drowning | Drowning | Strangulation
+13370,Cosmetics,Teeth whitening kit,Health risk / other,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+13372,"Clothing, textiles and fashion items",Children's clothes,Strangulation,Injuries,Strangulation,"Injuries,Strangulation | Strangulation | Injuries | Injuries,Strangulation | Injuries,Strangulation"
+13374,"Clothing, textiles and fashion items",Children's jacket,Injuries,Strangulation,,Strangulation | Strangulation | Strangulation | Strangulation | Strangulation
+13377,Toys,Plastic toy,Chemical;Choking,Damage to sight,Chemical;Choking,"Damage to hearing | Damage to sight | Choking | Damage to sight | Chemical,Choking"
+13392,Toys,Fancy-dress costume,Burns,Chemical,Burns,"Burns,Chemical | Chemical | Chemical | Strangulation | Strangulation,Suffocation"
+13418,Electrical appliances and equipment,Fryer,Fire,Electric shock,Fire,"Electric shock,Fire | Fire | Fire | Electric shock | Electric shock"
+13419,Toys,Playpen,Asphyxiation,Injuries,,"Choking,Injuries,Strangulation | Injuries,Strangulation | Injuries | Choking | Injuries,Strangulation"
+13425,Pressure equipment/vessels,Water cannon/monitor,Injuries,Burns,,"Burns | Burns,Fire,Other | Burns,Fire,Other | Electric shock | Electric shock"
+13435,Other - Hygiene product,Intimate care sponges,Health risk / other,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+13436,Machinery,Electric scooter,Fire,Injuries,Fire,"Electric shock,Injuries | Electric shock | Injuries | Burns,Fire,Injuries | Environment"
+13439,Machinery,Electric scooter,Fire,Electric shock,Fire,"Electric shock | Electric shock,Injuries | Chemical,Environment | Electric shock,Fire,Injuries | Environment"
+13440,Machinery,Electric scooter,Fire,Electric shock,,"Electric shock | Electric shock,Injuries | Environment | Injuries | Chemical,Environment"
+13441,Other - Hammam column,Hammam shower column,Electric shock,Cuts,,"Cuts,Injuries | Cuts,Injuries | Chemical | Chemical | Environment"
+13442,Machinery,Electric bicycle,Fire,Injuries,,Injuries | Injuries | Injuries | Injuries | Injuries
+13446,Toys,Pull-along toy car,Choking,Injuries,Choking,"Injuries | Environment | Chemical,Choking,Injuries | Choking,Injuries | Choking,Strangulation"
+13448,Machinery,Electric scooter,Electric shock;Fire,Injuries,Electric shock;Fire,"Electric shock,Injuries | Burns,Fire | Electric shock | Burns,Fire,Injuries | Injuries"
+13452,Machinery,Unicycle,Fire,Injuries,,"Electric shock,Injuries | Electric shock | Cuts,Injuries | Cuts,Injuries | Cuts,Injuries"
+13453,Cosmetics,Sunscreen,Health risk / other,Chemical,,Chemical | Chemical | Chemical | Chemical | Chemical
+13456,Machinery,Electric scooter,Fire,Electric shock,Fire,"Electric shock,Injuries | Burns,Fire | Electric shock | Injuries | Electric shock,Fire,Injuries"
+13469,Toys,Inflatable swim seat,Choking,Chemical,,Chemical | Chemical | Chemical | Drowning | Drowning
+13476,Kitchen/cooking accessories,Deep fryer,Fire,Burns,,"Burns,Electric shock | Environment | Environment | Burns,Cuts | Electric shock"
+13477,Kitchen/cooking accessories,Deep fryer,Fire,Burns,,"Burns,Electric shock | Environment | Environment | Burns,Cuts | Electric shock"
+13483,Toys,Inflatable toy,Asphyxiation,Chemical,,Choking | Chemical | Chemical | Chemical | Chemical
+13485,Toys,Inflatable swim seat,Asphyxiation,Drowning,,"Drowning,Injuries | Chemical | Drowning | Drowning | Drowning"
+13489,Toys,Inflatable swim seat,Choking,Drowning,,"Drowning | Drowning,Injuries | Drowning | Drowning | Drowning"
+13493,Toys,Inflatable toy,Choking,Chemical,Choking,"Chemical | Chemical | Chemical,Choking | Chemical | Chemical,Environment"
+13495,Electrical appliances and equipment,USB charger,Fire,Electric shock,Fire,"Fire | Electric shock | Electric shock | Chemical,Environment | Electric shock"
+13496,Toys,Bow toy set,Choking,Chemical,Choking,"Chemical | Choking | Choking,Injuries | Chemical,Environment | Suffocation"
+13498,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13499,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13500,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13506,Machinery,Electric bicycle,Fire,Injuries,Fire,"Injuries | Injuries | Chemical,Environment | Fire | Injuries"
+13507,Electrical appliances and equipment,USB charger,Fire,Electric shock,Fire,"Electric shock | Electric shock,Fire | Electric shock | Electric shock | Electric shock"
+13508,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13512,Childcare articles and children's equipment,Playpen,Choking,Injuries,Choking,"Injuries,Strangulation | Choking,Injuries,Strangulation | Injuries,Strangulation | Injuries | Choking"
+13523,Electrical appliances and equipment,Inverter welder,Electric shock,Burns,Electric shock,"Burns,Fire | Electric shock,Fire | Environment | Electric shock | Burns"
+13531,Toys,Plastic toy,Chemical,Choking,Chemical,"Chemical | Choking,Damage to hearing | Choking | Chemical | Choking"
+13533,Kitchen/cooking accessories,Portable blender,Cuts,Fire,,"Fire | Fire,Injuries | Environment | Burns | Burns,Electric shock"
+13540,Toys,Soft toy,Chemical,Choking,,Choking | Choking | Choking | Choking | Choking
+13541,Toys,Plastic toy,Chemical,Environment,,"Environment | Environment | Burns,Fire | Environment | Choking"
+13552,Cosmetics,Sun screen,Health risk / other,Chemical,,Microbiological | Chemical | Microbiological | Chemical | Chemical
+13565,Toys,Plush toy,Chemical;Environment,Choking,,"Choking | Choking | Choking | Choking | Choking,Injuries"
+13579,Motor vehicles,Passenger car,Environment,Injuries,Environment,Injuries | Injuries | Environment | Fire | Fire
+13583,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13586,Machinery,Electric tricycle,Fire,Electric shock,Fire,"Electric shock | Electric shock,Fire | Electric shock,Injuries | Choking | Injuries"
+13591,Machinery,Electric scooter,Fire,Electric shock,Fire,"Electric shock,Injuries | Chemical,Environment | Burns,Fire | Electric shock | Injuries"
+13592,Machinery,Electric scooter,Fire,Injuries,,"Electric shock | Electric shock,Injuries | Chemical,Environment | Injuries | Injuries,Suffocation"
+13593,Machinery,Electric bicycle,Fire,Electric shock,Fire,Injuries | Electric shock | Fire | Fire | Electric shock
+13594,Electrical appliances and equipment,Vacuum cleaner,Electric shock,Chemical,Electric shock,"Chemical,Environment | Burns,Electric shock | Chemical,Environment | Fire | Chemical,Environment"
+13595,Toys,Fancy dress costume set,Choking,Chemical,,"Chemical | Strangulation | Burns,Fire | Strangulation,Suffocation | Chemical"
+13596,Machinery,Electric wheelchair,Fire,Electric shock,,"Electric shock | Electric shock,Injuries | Environment | Injuries | Chemical,Environment"
+13598,Toys,Squeeze toy,Choking,Microbiological,Choking,"Microbiological | Choking | Microbiological | Suffocation | Chemical,Choking"
+13599,Toys,Squeeze toy,Choking,Chemical,Choking,"Chemical,Choking | Environment | Microbiological | Microbiological | Chemical"
+13600,Motor vehicles,Passenger car,Environment,Injuries,Environment,Injuries | Injuries | Environment | Fire | Fire
+13620,Motor vehicles,Passenger car / Passenger van,Injuries,Environment,Injuries,Environment | Environment | Environment | Injuries | Injuries
+13626,Toys,Squeeze toy,Chemical,Choking,,Choking | Choking | Microbiological | Choking | Choking
+13627,Decorative articles,Lighting snow globe,Fire,Environment,Fire,"Environment | Choking | Environment | Choking | Burns,Electric shock,Fire"
+13631,Toys,Inflatable mattress,Suffocation,Chemical,,Choking | Chemical | Choking | Chemical | Chemical
+13648,Toys,Plastic toy,Burns;Damage to sight;Fire,Environment,,"Environment | Environment | Environment | Choking,Damage to hearing | Choking"
+13649,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13672,Machinery,Angle grinder,Injuries,Cuts,Injuries,Electric shock | Injuries | Cuts | Cuts | Cuts
+13683,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13684,Machinery,Electric bicycle,Fire,Electric shock,Fire,Injuries | Electric shock | Fire | Fire | Electric shock
+13692,Toys,Soft toy,Burns,Choking,Burns,"Choking | Choking | Choking | Choking,Injuries,Strangulation | Burns,Choking"
+13693,"Clothing, textiles and fashion items",Sandals,Environment,Chemical,Environment,"Choking | Chemical | Injuries,Strangulation | Chemical,Environment | Chemical"
+13694,"Clothing, textiles and fashion items",Sandals,Environment,Chemical,Environment,"Choking | Chemical | Injuries,Strangulation | Chemical | Chemical,Environment"
+13695,Electrical appliances and equipment,Blender,Environment,Electric shock,Environment,Burns | Electric shock | Electric shock | Environment | Electric shock
+13696,Toys,Fancy-dress costume,Burns,Chemical,Burns,"Chemical | Strangulation | Burns,Chemical | Burns | Strangulation"
+13697,Electrical appliances and equipment,Hot water bottle,Chemical;Environment,Electric shock,Chemical;Environment,"Electric shock | Fire | Electric shock | Electric shock,Fire | Chemical,Environment"
+13698,"Clothing, textiles and fashion items",Sport shoes,Environment,Chemical,Environment,Chemical | Choking | Chemical | Environment | Injuries
+13711,Machinery,Electric bicycle,Fire,Injuries,Fire,Injuries | Fire | Electric shock | Injuries | Electric shock
+13712,Machinery,Electric bicycle,Fire,Injuries,Fire,Injuries | Injuries | Injuries | Fire | Injuries
+13714,Machinery,Electric bicycle,Fire,Injuries,Fire,Injuries | Injuries | Fire | Injuries | Fire
+13715,Toys,LED lamp,Environment,Electric shock,Environment,Electric shock | Electric shock | Environment | Electric shock | Environment
+13717,Toys,Toy keyboard,Environment,Choking,Environment,"Environment | Choking,Injuries | Choking | Chemical | Choking"
+13719,Machinery,Electric bicycle,Fire,Injuries,Fire,Injuries | Fire | Injuries | Injuries | Injuries
+13720,Machinery,Electric bicycle,Fire,Injuries,Fire,Injuries | Fire | Injuries | Injuries | Electric shock
+13722,Gadgets,Ear cleaner,Environment,Chemical,Environment,"Chemical,Environment | Environment | Chemical | Chemical,Environment | Damage to hearing"
+13729,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13735,"Clothing, textiles and fashion items",Children's clothing set,Choking;Cuts,Injuries,,"Injuries | Injuries | Injuries | Injuries,Strangulation | Injuries,Strangulation"
+13736,"Clothing, textiles and fashion items",Children's dress,Choking;Cuts,Injuries,,"Injuries,Strangulation | Injuries | Injuries,Strangulation | Injuries,Strangulation | Injuries"
+13737,"Clothing, textiles and fashion items",Children's clothing set,Choking;Cuts,Injuries,,"Injuries | Injuries | Strangulation | Injuries,Strangulation | Injuries"
+13738,"Clothing, textiles and fashion items",Children's clothing,Choking;Cuts,Injuries,,"Injuries | Injuries | Injuries | Injuries | Injuries,Strangulation"
+13739,"Clothing, textiles and fashion items",Children's clothing set,Choking;Cuts,Injuries,,"Injuries | Injuries | Injuries | Chemical | Injuries,Strangulation"
+13740,"Clothing, textiles and fashion items",Children's clothing set,Choking;Cuts,Injuries,,"Injuries | Injuries,Strangulation | Strangulation | Injuries | Injuries,Strangulation"
+13741,Electrical appliances and equipment,Hair curler,Electric shock,Environment,Electric shock,"Chemical,Environment | Electric shock | Environment | Environment | Electric shock"
+13749,Toys,Toy gun,Chemical;Choking,Environment,Chemical;Choking,"Environment | Environment | Chemical,Choking,Damage to sight | Damage to sight | Damage to hearing"
+13752,Childcare articles and children's equipment,Soother,Suffocation,Choking,,Choking | Chemical | Choking | Chemical | Choking
+13753,Childcare articles and children's equipment,Soother,Suffocation,Chemical,Suffocation,Suffocation | Chemical | Chemical | Choking | Choking
+13755,Electrical appliances and equipment,Water pump,Fire,Environment,Fire,"Burns,Fire | Chemical,Environment | Electric shock | Environment | Electric shock"
+13758,Decorative articles,Christmas candle,Fire,Environment,Fire,Fire | Environment | Choking | Environment | Choking
+13772,"Clothing, textiles and fashion items",Children's slippers,Chemical,Strangulation,Chemical,Chemical | Injuries | Strangulation | Strangulation | Strangulation
+13778,Toys,Soft toy,Strangulation,Choking,Strangulation,"Choking | Choking | Choking | Choking | Chemical,Choking,Strangulation"
+13779,Toys,Bouncing ball,Choking,Chemical,,"Chemical | Chemical,Environment | Chemical | Chemical | Chemical"
+13783,Electrical appliances and equipment,Nail polish removal hub,Fire,Environment,,"Electric shock | Environment | Environment | Chemical,Environment | Chemical,Environment"
+13787,Motor vehicles,Passenger car,Fire,Injuries,Fire,Fire | Injuries | Injuries | Injuries | Injuries
+13795,Motor vehicles,Passenger van / Light commercial vehicle,Environment,Injuries,,Injuries | Injuries | Injuries | Injuries | Fire
+13797,Toys,Battery operated toy,Chemical;Choking,Environment,Chemical,Environment | Environment | Chemical | Environment | Environment
+13800,Toys,Plastic toy,Damage to hearing,Choking,,Chemical | Choking | Choking | Choking | Chemical
+15803,Motor vehicles,Passenger car,Environment,Injuries,,Fire | Injuries | Injuries | Injuries | Injuries
+17189,Motor vehicles,Passenger car,Environment,Injuries,,Fire | Injuries | Injuries | Injuries | Injuries
