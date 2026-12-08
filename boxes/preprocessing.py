@@ -375,6 +375,73 @@ def flag_thin(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
 
 
 # ---------------------------------------------------------------------------
+# Low-information descriptions (a second flag, next to is_thin; is_thin is not changed)
+# ---------------------------------------------------------------------------
+# Words that are only a unit of measure ("35 ml", "32 cm"). They say nothing about the product.
+UNIT_WORDS = {"ml", "l", "g", "kg", "cm", "mm", "m", "pcs", "w", "v"}
+
+# Small filler words that carry no information about the product.
+FILLER_WORDS = {"and", "with", "of", "the", "a", "de", "made", "set", "consisting", "size", "in", "for"}
+
+
+def _letter_words(text) -> set[str]:
+    """The different words of a text, in lower case. A word is a run of letters.
+
+    Numbers are not words, so "250ml" gives {"ml"} and "glued-on" gives {"glued", "on"}.
+    A one-letter leftover (like the "s" of "children's") is dropped: it is never a clue.
+    Never raises an error: a missing text (None) gives an empty set.
+    """
+    # normalise_text lower-cases and tidies. [^\W\d_]+ means "letters only" (no digits, no _).
+    words = re.findall(r"[^\W\d_]+", normalise_text(text))
+    return {word for word in words if len(word) > 1 or word in UNIT_WORDS}
+
+
+def content_word_count(category: str, product: str, description: str) -> int:
+    """How many different content words the description has left after cleaning.
+
+    Cleaning removes: numbers, unit words (ml, kg, cm ...), filler words (and, with, of ...)
+    and every word that is already in the product or in the category.
+    Reads only the three input fields, never the answer columns.
+
+    Example: category "Perfume", product "Perfume", description "Eau de parfum, 35 ml."
+             -> "eau" and "parfum" are left -> 2
+    Never raises an error: missing texts count as empty.
+    """
+    # The different words of the description, with numbers already gone.
+    description_words = _letter_words(description)
+    # Words that tell us nothing new: units, fillers, and what the product and category already say.
+    known_words = UNIT_WORDS | FILLER_WORDS | _letter_words(product) | _letter_words(category)
+    # "-" on sets means "the words of the description that are not in known_words".
+    return len(description_words - known_words)
+
+
+def is_low_info(category: str, product: str, description: str, max_words: int) -> bool:
+    """True when the description has max_words or fewer content words left.
+
+    max_words has no default on purpose: the threshold is chosen by looking at the counts
+    (see content_word_count), not guessed.
+    """
+    return content_word_count(category, product, description) <= max_words
+
+
+def flag_low_info(df: pd.DataFrame, max_words: int) -> tuple[pd.DataFrame, dict]:
+    """Add a True/False column "is_low_info" to a frame. Nothing is removed or changed.
+
+    Same shape as flag_thin: the result is a copy, and is_thin is not touched.
+    Returns (frame_with_flag, counts). counts has: rows_checked, low_info_flagged.
+    """
+    flagged = df.copy()
+    # fillna("") turns missing values into "", which count as "no words".
+    flagged["is_low_info"] = [
+        is_low_info(category, product, description, max_words)
+        for category, product, description in zip(
+            df["category"].fillna(""), df["product"].fillna(""), df["description"].fillna("")
+        )
+    ]
+    return flagged, {"rows_checked": len(df), "low_info_flagged": int(flagged["is_low_info"].sum())}
+
+
+# ---------------------------------------------------------------------------
 # The whole pipeline: all the steps above, in order, and save the result
 # ---------------------------------------------------------------------------
 def _to_records(df: pd.DataFrame) -> list[dict]:
