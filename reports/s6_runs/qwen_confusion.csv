@@ -1,0 +1,18 @@
+true,Chemical,Injuries,Choking,Electric shock,Fire,Environment,Strangulation,Suffocation,Microbiological,Burns,Health risk / other,Drowning,Cuts,Damage to sight,Damage to hearing,Entrapment,FAILED / none,total,right %
+Chemical,549,10,16,1,0,1,2,1,0,1,0,1,0,0,0,0,148,730,75
+Injuries,3,132,2,3,6,2,2,0,0,1,0,2,0,1,0,3,25,182,73
+Choking,17,2,127,0,0,3,1,1,1,0,0,1,0,0,0,0,2,155,82
+Electric shock,3,0,0,117,5,4,0,0,0,0,0,0,2,0,0,0,1,132,89
+Fire,5,30,1,35,12,3,0,0,0,0,0,0,0,0,0,0,10,96,12
+Environment,35,8,3,12,0,23,0,0,0,1,0,0,0,0,0,0,6,88,26
+Strangulation,0,1,5,0,0,0,11,0,0,0,0,0,0,0,0,0,0,17,65
+Suffocation,0,0,5,0,0,0,0,7,0,0,0,0,0,0,0,0,0,12,58
+Microbiological,7,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,10,10
+Burns,2,1,2,1,0,1,0,0,0,1,0,0,0,0,0,0,1,9,11
+Health risk / other,5,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,8,25
+Drowning,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,0,1,6,83
+Cuts,1,2,0,2,0,1,0,0,0,0,0,0,0,0,0,0,0,6,0
+Damage to sight,0,0,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,5,100
+Damage to hearing,0,0,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,4,25
+Asphyxiation,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0
+Entrapment,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,2,50

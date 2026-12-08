@@ -1,0 +1,35 @@
+# Closed list of law names in the LIBRARY split (made by tools/make_law_list.py).
+# RiskAssessment only accepts these names.
+law_names:
+- ATEX Directive
+- Agricultural and Forestry Vehicles Approval Regulation
+- Batteries and Accumulators Directive
+- Biocidal Products Regulation
+- CLP Regulation
+- Commission Decision 2012/32/EU (flail-type cutting attachments)
+- Construction Products Regulation
+- Cosmetic Products Regulation
+- Directive on basic safety standards (ionising radiation)
+- Electromagnetic Compatibility (EMC) Directive
+- Food Imitating Products Directive
+- Gas Appliances Regulation
+- General Product Safety (GPSD/GPSR)
+- Low Voltage Directive
+- Machinery Directive
+- Marine Equipment Directive
+- Motor Vehicles Approval Regulation
+- Persistent Organic Pollutants (POP) Regulation
+- Personal Protective Equipment Regulation
+- Pressure Equipment Directive
+- Pyrotechnics Directive
+- REACH Regulation
+- Radio Equipment Directive
+- Recreational Craft Directive
+- Regulation ECE 22-05
+- Regulation UN/ECE No 44-04
+- Regulation on detergents
+- RoHS Directive
+- Simple Pressure Vessels Directive
+- Tobacco Products Directive
+- Toy Safety Directive
+- Two- or Three-Wheel Vehicles Approval Regulation

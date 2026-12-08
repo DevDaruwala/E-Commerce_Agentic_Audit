@@ -1,0 +1,363 @@
+# Codebook v1 (2026-12-07) - definitions of the danger labels
+#
+# Who reads this:  Dev (to edit), the code (allowed label list), Gemini (system prompt).
+# Built from:      Dev's hand labels on reports/codebook_sample_dev50.csv
+#                  + checks against the LIBRARY split (11,913 alerts).
+# Examples:        short summaries of LIBRARY alerts (never the 50 dev alerts).
+#                  'id' is the library index, kept so anyone can check the full alert.
+#                  Only 'text' is meant for Gemini's prompt.
+# Status:          v1. Passed the 10-alert self-test on 2026-12-07 (see self_test below).
+
+version: v1
+
+# ---------------------------------------------------------------------------
+# General rules (these go into Gemini's system prompt, above the labels)
+# ---------------------------------------------------------------------------
+general_rules:
+  - A product can have several dangers. List every danger that has evidence, most serious first.
+  - A danger needs evidence - words in the description (product evidence) or past
+    cases among the neighbours (pattern evidence). No evidence, no danger.
+  - Do not invent specifics. Only name a substance, part or defect if it appears in
+    the description. Otherwise say that similar past cases had it and what to check.
+  - Some dangers come from paperwork, not the product itself (missing warnings, missing
+    user manual, missing documents). The description never shows these. Only pattern
+    evidence can point to them.
+  - Many chemical and bacterial dangers are found only by a lab test or by reading the
+    ingredient list on the box. Say what should be checked (e.g. "ingredient list",
+    "lab test for lead").
+  - The inspectors' labels are not perfectly consistent. When the neighbours disagree,
+    follow the definitions below, not the majority.
+
+# The label "Other" exists in the data (34 library alerts, 0 in dev) but is NOT allowed
+# as an answer: it has no clear meaning (overheating sleeping bag, radiation, gas leak,
+# loss of propulsion...) and cannot be scored on dev.
+excluded_labels: [Other]
+
+# ---------------------------------------------------------------------------
+# The 17 allowed labels (names must match the data exactly)
+# ---------------------------------------------------------------------------
+labels:
+
+  # ---- Group 1: breathing and the neck --------------------------------------
+  - name: Choking
+    definition: A small part, small object or loose filling can get into a child's
+      mouth and block the airway from the inside.
+    counts: detachable eyes, wheels, keys, suction cups, projectiles, small pieces of a
+      set; stuffing that comes out through weak seams; reachable button batteries
+      (usually together with Chemical); small teethers.
+    does_not_count: a bag or fabric over the face (Suffocation); a cord around the neck
+      (Strangulation); swallowed magnets damaging the gut (Injuries, sometimes Choking too).
+    clue_words: [small parts, set of, eyes, wheels, projectiles, bullets, suction cup,
+      buttons, battery operated, with LED light, for children, months and older, stuffing]
+    often_paired_with: [Chemical, Strangulation, Suffocation, Injuries]
+    examples:
+      - id: 774
+        text: "Puffer toy: the eyes come off easily; a small child may put them in the mouth and choke."
+      - id: 1880
+        text: "Soft toy: weak seams let the stuffing out; a child may put it in the mouth and choke."
+      - id: 9371
+        text: "Toy wand: the handle breaks easily and the button batteries become reachable; a child may choke or swallow them (also Chemical)."
+
+  - name: Suffocation
+    definition: Something covers a child's nose and mouth from the outside, or a baby
+      ends up in a position where it cannot breathe.
+    counts: thin plastic packaging bag or film; a hood that can fall over the face;
+      baby sleeping bag without arm openings (baby slips inside); cot or cradle that
+      tilts so the baby rolls onto its face.
+    does_not_count: something stuck inside the airway (Choking); gas or smoke
+      (Asphyxiation); a cord around the neck (Strangulation).
+    clue_words: [plastic bag, packaging, hood, sleeping bag, cradle, cot, baby]
+    often_paired_with: [Choking, Entrapment, Asphyxiation]
+    note: In the library, thin plastic bags are labelled Suffocation (never
+      Asphyxiation). Two recent dev alerts used Asphyxiation for the same thing.
+      If the neighbours do that too, list both.
+    examples:
+      - id: 5310
+        text: "Toy pistol: the plastic packaging is too thin; it can cover a child's mouth and nose."
+      - id: 11453
+        text: "Baby sleeping bag: the hood may cover the baby's mouth and nose."
+      - id: 11424
+        text: "Baby sleeping bag: no arm openings, so the baby may slip down inside."
+
+  - name: Asphyxiation
+    definition: The air itself becomes unsafe to breathe - carbon monoxide, gas, smoke,
+      or lack of oxygen - usually from gas appliances, heaters or failing alarms.
+    counts: gas stoves, heaters and cookers making too much carbon monoxide; gas cut-off
+      that does not work; smoke or CO alarms that do not warn; heaters that overheat
+      when covered.
+    does_not_count: a plastic bag over the face (Suffocation, see its note); a small part
+      in the airway (Choking).
+    clue_words: [gas, stove, heater, cooker, smoke detector, carbon monoxide, alarm]
+    often_paired_with: [Fire, Burns]
+    note: Rare (26 library alerts). Library labels here are noisy - some alerts with
+      choking or cord texts carry this label.
+    examples:
+      - id: 6321
+        text: "Portable gas stove: too much carbon monoxide in the exhaust gas."
+      - id: 5879
+        text: "Gas heater: the gas is not cut off when the air gets unsafe; unconsciousness or death."
+      - id: 11023
+        text: "Smoke detector: the alarm is too quiet, so people are not warned of smoke and fire (also Burns, Fire)."
+
+  - name: Strangulation
+    definition: A cord, rope, strap or loop can wrap around a child's neck.
+    counts: drawstrings or functional cords in the hood and neck area; cords on toys or
+      teething necklaces that are too long; rope ladders; swings or fabric that form a loop.
+    does_not_count: cords at the waist that can get caught (Injuries); a child stuck in a
+      gap (Entrapment).
+    clue_words: [cord, drawstring, rope, string, strap, necklace, loop, hood]
+    often_paired_with: [Choking, Entrapment, Injuries]
+    note: Neck and hood cords on children's clothing are usually labelled Injuries as
+      well (172 of 246 clothing alerts with Strangulation), because the child can be
+      caught during play. List both for clothing.
+    examples:
+      - id: 2672
+        text: "Children's hoodie: long cords with free ends in the hood and neck area."
+      - id: 1710
+        text: "Soother holder: the cord is too long and can strangle a child."
+      - id: 3162
+        text: "Sensory swing: the fabric forms a loop that can catch a child's head."
+
+  - name: Entrapment
+    definition: A child's head, limb, finger or foot can get stuck in a gap or opening.
+    counts: gaps between cot slats that are too wide; gaps between parts of furniture or
+      childcare products; feet caught in pedals; parts of inflatables that trap an arm.
+    does_not_count: a cord around the neck (Strangulation).
+    clue_words: [slats, slatted, gap, opening, cot, playpen, armbands, folding]
+    often_paired_with: [Strangulation, Suffocation, Asphyxiation, Drowning]
+    examples:
+      - id: 3505
+        text: "Children's cot: the gaps between the slats are too wide; a child can get stuck."
+      - id: 9489
+        text: "Folding chair: fingers can be trapped between moving parts (also Injuries)."
+      - id: 1887
+        text: "Tricycle with push handle: the child's feet can get caught in the moving pedals."
+
+  - name: Drowning
+    definition: A product meant for water or used near water fails to keep a person
+      safe or afloat, or lets water in.
+    counts: swim seats and armbands sold as toys or failing; pools where children can
+      climb in; boat parts that are not watertight.
+    does_not_count: bacteria in water toys (Microbiological).
+    clue_words: [swim, inflatable, armbands, swimming pool, float, portlight, boat]
+    often_paired_with: [Entrapment]
+    examples:
+      - id: 254
+        text: "Swim seat: designed and labelled as a toy; children can drown without constant supervision."
+      - id: 7981
+        text: "Swimming aid discs: weak material and no warning about supervision."
+      - id: 1563
+        text: "Motorboat: not enough buoyancy; it can sink when flooded."
+
+  # ---- Group 2: heat and electricity ----------------------------------------
+  - name: Electric shock
+    definition: A user can touch live electrical parts.
+    counts: poor insulation, too-small gaps between high and low voltage parts in
+      chargers; thin wires in lighting chains; plugs and adapters that expose pins.
+    does_not_count: overheating that starts a fire (Fire); hot surfaces (Burns).
+    clue_words: [charger, plug, plug-in, adapter, lighting chain, mains, heater, lamp]
+    often_paired_with: [Fire, Burns]
+    examples:
+      - id: 3792
+        text: "USB charger: too little insulation between the mains side and the output side; live parts reachable."
+      - id: 2290
+        text: "Lighting chain: the wire is too thin, the insulation melts and exposes live parts."
+      - id: 6258
+        text: "Table lamp: wires can come loose from the socket and be touched."
+
+  - name: Fire
+    definition: The product can catch fire, start a fire or explode.
+    counts: insulation that is not fire-resistant; overheating batteries in vehicles,
+      e-scooters and chargers; flammable liquids without the required warnings.
+    does_not_count: burns from a hot surface with no fire (Burns).
+    clue_words: [battery, lithium, e-scooter, charger, flammable, fragrance mixture,
+      heater, fireworks, lighter]
+    often_paired_with: [Burns, Electric shock, Injuries]
+    examples:
+      - id: 8743
+        text: "USB charger: the insulation material is not fire-resistant."
+      - id: 335
+        text: "Electric scooter: no battery temperature control; it may overheat while charging (also Burns)."
+      - id: 7217
+        text: "Passenger car: the high-voltage battery can overheat (also Injuries)."
+
+  - name: Burns
+    definition: A person's skin can be burned by heat, flames or hot parts.
+    counts: parts that get too hot; melting components; lighters that attract children;
+      fireworks ejecting burning material.
+    does_not_count: chemical burns to the gut from a swallowed button battery (Chemical).
+    clue_words: [heater, lighter, fireworks, air fryer, hot, heating]
+    often_paired_with: [Fire, Electric shock, Injuries]
+    examples:
+      - id: 6125
+        text: "Fan: the windings and metal parts heat up and can burn the user."
+      - id: 9500
+        text: "Novelty lighter: its shape attracts children, who may burn themselves (also Fire)."
+      - id: 10757
+        text: "Aroma diffuser: breaks when hot water is used, burning the user."
+
+  # ---- Group 3: substances and germs ----------------------------------------
+  - name: Chemical
+    definition: The product contains a substance that can harm a person's health -
+      banned, restricted or above the allowed limit.
+    counts: banned ingredients on a cosmetic's ingredient list (BMHCA alone is in about
+      half of the library's Chemical alerts); phthalates in soft plastic and PVC; lead
+      or cadmium in jewellery and toys; reachable button batteries (swallowing burns the
+      gut - inspectors label this Chemical together with Choking).
+    does_not_count: substances that harm the environment only (Environment); bacteria
+      (Microbiological).
+    clue_words: [perfume, eau de parfum, eau de toilette, cosmetic, PVC, plasticised,
+      soft plastic, jewellery, tattoo ink, battery, with LED light]
+    often_paired_with: [Choking, Environment, Damage to sight]
+    note: Usually found by the ingredient list or a lab test, so the description rarely
+      shows it. Say what to check.
+    examples:
+      - id: 9974
+        text: "Eau de parfum: the ingredient list shows BMHCA, which is banned in cosmetics."
+      - id: 1822
+        text: "Women's flat shoes: lab test found too much phthalate (DBP)."
+      - id: 4347
+        text: "Earrings: lab test found too much cadmium."
+
+  - name: Environment
+    definition: The product contains a substance that harms the environment (more than
+      the person using it).
+    counts: lead in solder in electronics (most cases); cadmium in batteries; long-lasting
+      pollutants such as PFOA-related compounds or SCCPs - these can be in cosmetics,
+      cables and plastics too.
+    does_not_count: substances that mainly harm the user (Chemical).
+    clue_words: [electronic, LED, solar lamp, radio, cable, battery operated, glow stick, lip liner]
+    often_paired_with: [Chemical]
+    note: Lead in solder is usually labelled Environment (650 library alerts) and
+      sometimes Chemical as well (128).
+    examples:
+      - id: 5014
+        text: "Glow stick: the solder contains too much lead."
+      - id: 6951
+        text: "Lip liner: contains a PFOA-related compound, a long-lasting pollutant."
+      - id: 11485
+        text: "Radio-controlled toy car: the batteries contain cadmium (also Chemical)."
+
+  - name: Microbiological
+    definition: The product is contaminated with bacteria, mould or yeast that can cause
+      infections.
+    counts: too many bacteria in cosmetics (shower gel, make-up, water sprays, tooth
+      powder); contaminated liquids in toys such as soap bubbles.
+    does_not_count: banned substances (Chemical).
+    clue_words: [natural, organic, water-based, liquid, cream, gel, bubbles]
+    often_paired_with: [Health risk / other]
+    note: Only a lab test finds this. Cosmetics' neighbours will mostly say Chemical -
+      do not follow them unless a past case shows bacteria.
+    examples:
+      - id: 1190
+        text: "Soap bubble stick: too many bacteria in the bubble liquid."
+      - id: 3602
+        text: "Mouthwash: contaminated with Burkholderia cepacia bacteria."
+      - id: 1604
+        text: "Make-up: contaminated with Pseudomonas aeruginosa bacteria."
+
+  - name: Health risk / other
+    definition: The product does not do its health or protection job, or harms health in
+      a way none of the other labels describe.
+    counts: filter masks that do not filter enough; missing compliance documents for
+      protective equipment; sunscreen with lower protection than claimed; false health
+      claims (e.g. a watch that "measures blood sugar"); substances like cannabinoids.
+    does_not_count: a clearly named physical or chemical danger (use that label).
+    clue_words: [mask, KN95, FFP2, protective, sunscreen, claims, e-cigarette]
+    often_paired_with: [Injuries, Chemical]
+    examples:
+      - id: 3563
+        text: "Particle filter mask: does not filter enough, so it does not protect."
+      - id: 3527
+        text: "Sunscreen: the real protection factor is lower than claimed."
+      - id: 11506
+        text: "Smartwatch: falsely claims to measure blood sugar."
+
+  # ---- Group 4: body injuries ---------------------------------------------------
+  - name: Injuries
+    definition: The product can physically hurt a person - falls, breaking, collapsing,
+      crushing, pinching, impact, or swallowed magnets.
+    counts: scooters, ladders, chairs that break or tip; swallowed magnets attracting
+      each other in the gut; parts that move unexpectedly; cords at the waist that catch.
+    does_not_count: cuts from sharp edges or blades only (Cuts); eye injuries (Damage to
+      sight).
+    clue_words: [ladder, scooter, chair, bike, vehicle, magnet, magnetic, folding,
+      climbing]
+    often_paired_with: [Cuts, Fire, Choking, Damage to sight]
+    note: The most general label. Use it when the harm is physical and no more exact
+      label fits; add the exact label too when one fits.
+    examples:
+      - id: 10446
+        text: "Magnet toy: small strong magnets; if swallowed they attract each other in the gut."
+      - id: 3926
+        text: "Bicycle: the stem can come loose, causing loss of steering and falls."
+      - id: 1122
+        text: "Motorcycle helmet: does not absorb impact well enough."
+
+  - name: Cuts
+    definition: A sharp edge, point or blade can cut the user.
+    counts: blades in blenders, saws and grinders without enough protection; metal parts
+      that break into sharp pieces.
+    does_not_count: general falls or crushing (Injuries).
+    clue_words: [blade, blender, saw, knife, grinder, sharp, metal]
+    often_paired_with: [Injuries]
+    examples:
+      - id: 2124
+        text: "Saw blade for angle grinder: not enough protection from the spinning blade."
+      - id: 4341
+        text: "Riding helmet: breaks easily into sharp edges."
+      - id: 4610
+        text: "Toy roller skates: the bottom bolt has a sharp edge (also Injuries)."
+
+  - name: Damage to sight
+    definition: The eyes can be harmed.
+    counts: lasers that are too powerful; very bright LEDs; toy projectiles with too much
+      energy; fireworks; eyelash or eye products with harmful substances.
+    does_not_count: general injuries to the body (Injuries).
+    clue_words: [laser, LED, light, projector, projectile, toy gun, eyelash, eye]
+    often_paired_with: [Injuries, Burns, Chemical]
+    examples:
+      - id: 8565
+        text: "Laser pointer: the beam is too powerful for the eyes."
+      - id: 3904
+        text: "Toy gun: the projectiles are too fast and can injure the eyes."
+      - id: 8462
+        text: "Fireworks: burst too close to the ground, hurting bystanders' eyes (also Burns)."
+
+  - name: Damage to hearing
+    definition: The product is too loud and can damage hearing.
+    counts: fireworks and toys with too high a sound level (measured in dB).
+    clue_words: [fireworks, firecracker, toy gun, cap gun, siren, sound, whistle]
+    often_paired_with: [Burns, Injuries, Fire]
+    examples:
+      - id: 9917
+        text: "Fireworks: too loud (up to 126 dB)."
+      - id: 5848
+        text: "Toy recorder: too loud (up to 120.5 dB)."
+      - id: 2903
+        text: "Soft toy: the sound is too loud for a child's ears."
+# ---------------------------------------------------------------------------
+# Category patterns (from the library, not fixed rules)
+# ---------------------------------------------------------------------------
+category_patterns:
+  - category: Pyrotechnic articles
+    pattern: Almost always Burns, plus one or more of Injuries, Damage to sight,
+      Damage to hearing, Fire. The full four-label set (Burns, Damage to hearing, Fire,
+      Injuries) appears in only 7 of 127 library alerts, but in all 4 fireworks of the
+      dev sample - labelling may have changed recently. Follow the neighbours.
+  - category: Cosmetics
+    pattern: Mostly Chemical (banned ingredients, BMHCA). Microbiological when bacteria
+      are found. The description almost never shows which.
+  - category: Electrical appliances and equipment
+    pattern: Electric shock, Fire and Burns together; lead in solder gives Environment.
+  - category: Protective equipment
+    pattern: Mostly Health risk / other (masks that do not protect).
+
+# ---------------------------------------------------------------------------
+# Self-test (2026-12-07): 10 random library alerts not used as examples, labelled
+# from category + product + description only, then compared with the inspectors.
+# ---------------------------------------------------------------------------
+self_test:
+  exact_match: 7 of 10
+  fixed_definition: 1   # 4027 children's jacket: missed Injuries -> note added to Strangulation
+  no_clue_in_description: 2   # 7322 costume (chromium VI), 1345 van (battery cable fire)
