@@ -206,3 +206,24 @@ Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 
 ---
 
+## 2026-12-08 22:42:22
+
+**Commit:** S7 Blocks 3-4: pipeline v2, router, prompt B, Block 4 library runs, weighted vote, dev-run tools
+
+Pipeline v2 (schemas_v2, analyst_v2) with vote/LLM router, code-filled forms and checks.
+Block 4: vote vs qwen2.5:7b vs qwen3:8b on 100 library alerts, Gemini partial run,
+weighted vote on a 2,000-alert library slice, and the overnight S7 dev run tools.
+Run outputs of the dev run still in progress are not included.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+
+**Files changed:** 41 files changed, 7509 insertions(+), 25 deletions(-)
+
+---
+
+
+## 2026-12-09
+
+S7 dev run scored: reports/S7_dev.md. Search misses (does looking wider help?, library slice, CPU): reports/S7_search_misses.md.
+
+---
